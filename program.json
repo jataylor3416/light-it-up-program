@@ -107,6 +107,16 @@
       "notes": "The tree AND all the plaza lights come on at 6:05 PM. Snow machines on."
     },
     {
+      "id": "c15",
+      "type": "santa",
+      "title": "Santa arrives!",
+      "who": "Santa",
+      "minutes": 5,
+      "status": "tentative",
+      "script": "Wait... do you hear that? I think someone special saw our lights...",
+      "notes": "Right after the lights come on. Santa walks to his seat next to Lobo. Entrance route: TBD."
+    },
+    {
       "id": "c7",
       "type": "host",
       "title": "Welcome",
@@ -119,12 +129,12 @@
     {
       "id": "c8",
       "type": "performance",
-      "title": "Eden performance",
-      "who": "Eden",
+      "title": "Dance performance",
+      "who": "EstiloE (Eden)",
       "minutes": 7,
-      "status": "tentative",
-      "script": "Please welcome to the stage...",
-      "notes": "Length TBD. Is this the EstiloE dance (7 min)?"
+      "status": "confirmed",
+      "script": "Please welcome to the stage... EstiloE!",
+      "notes": "7-minute set."
     },
     {
       "id": "c9",
@@ -188,20 +198,95 @@
     }
   ],
   "prep": [
-    { "id": "p1", "task": "Games and clothes", "owner": "Stephi", "done": false },
-    { "id": "p2", "task": "Seat for Santa next to Lobo", "owner": "", "done": false },
-    { "id": "p3", "task": "Snow machines: decide placement", "owner": "", "done": false },
-    { "id": "p4", "task": "Map out where everything goes", "owner": "", "done": false },
-    { "id": "p5", "task": "Table for games + table for letters to Santa; place the mailbox", "owner": "", "done": false },
-    { "id": "p6", "task": "Blanca tree toward the back of the kiosk", "owner": "", "done": false },
-    { "id": "p7", "task": "Coffee shop service", "owner": "", "done": false },
-    { "id": "p8", "task": "Make sure the barista is ready for Saturday", "owner": "", "done": false },
-    { "id": "p9", "task": "Give Randy instructions (push off Grinch)", "owner": "", "done": false },
-    { "id": "p10", "task": "Cuadra Sebastian sign", "owner": "", "done": false },
-    { "id": "p11", "task": "Charge information", "owner": "Ky", "done": false },
-    { "id": "p12", "task": "Red & white ribbon for the parking stanchions", "owner": "", "done": false },
-    { "id": "p13", "task": "Piñata", "owner": "", "done": false },
-    { "id": "p14", "task": "Horse waste collector", "owner": "", "done": false },
-    { "id": "p15", "task": "Lights rehearsal with Beto + crew for the night", "owner": "Beto", "done": false }
+    {
+      "id": "p1",
+      "task": "Games and clothes",
+      "owner": "Stephi",
+      "done": false
+    },
+    {
+      "id": "p2",
+      "task": "Seat for Santa next to Lobo",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p3",
+      "task": "Snow machines: decide placement",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p4",
+      "task": "Map out where everything goes",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p5",
+      "task": "Table for games + table for letters to Santa; place the mailbox",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p6",
+      "task": "Blanca tree toward the back of the kiosk",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p7",
+      "task": "Coffee shop service",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p8",
+      "task": "Make sure the barista is ready for Saturday",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p9",
+      "task": "Give Randy instructions (push off Grinch)",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p10",
+      "task": "Cuadra Sebastian sign",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p11",
+      "task": "Charge information",
+      "owner": "Ky",
+      "done": false
+    },
+    {
+      "id": "p12",
+      "task": "Red & white ribbon for the parking stanchions",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p13",
+      "task": "Piñata",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p14",
+      "task": "Horse waste collector",
+      "owner": "",
+      "done": false
+    },
+    {
+      "id": "p15",
+      "task": "Lights rehearsal with Beto + crew for the night",
+      "owner": "Beto",
+      "done": false
+    }
   ]
 }
