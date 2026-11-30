@@ -6,29 +6,43 @@
     "start": "17:00",
     "venue": "Plaza Frida · Little Rock, AR",
     "hosts": "Jamie Taylor · Co-host TBD",
-    "notes": "Draft run of show. Times are estimates except where marked Confirmed. Sunset is about 4:55 PM, so the plaza is dark before the lighting."
+    "notes": "Lights go on at 6:05 PM. The only performance before the lighting is Silent Night. Times are estimates except where marked Confirmed."
   },
   "ongoing": [
     {
       "id": "o1",
       "title": "Letters to Santa table",
-      "detail": "Kids write a letter and seal it in an envelope. Supplies: paper, envelopes, markers, collection box.",
+      "detail": "Kids write a letter, seal it in an envelope, and drop it in the mailbox.",
       "when": "All night",
       "owner": "TBD"
     },
     {
       "id": "o2",
+      "title": "Games table",
+      "detail": "Games for kids, plus the piñata.",
+      "when": "All night · games segment after the horse",
+      "owner": "Stephi"
+    },
+    {
+      "id": "o3",
+      "title": "Coffee shop service",
+      "detail": "Barista confirmed and ready for Saturday.",
+      "when": "All night",
+      "owner": "TBD"
+    },
+    {
+      "id": "o4",
       "title": "Background music",
-      "detail": "Holiday playlist between performances. Lower it during host announcements.",
+      "detail": "Holiday playlist between segments. Lower it during host announcements.",
       "when": "Between segments",
       "owner": "DJ / sound TBD"
     },
     {
-      "id": "o3",
-      "title": "Christmas tree (center of plaza)",
-      "detail": "Stays dark until the lighting cue. Check power and the switch before 4:30 PM.",
-      "when": "Lights on at the lighting cue",
-      "owner": "TBD"
+      "id": "o5",
+      "title": "Christmas tree + plaza lights",
+      "detail": "Stay dark until 6:05 PM. Beto runs the lights.",
+      "when": "On at 6:05 PM",
+      "owner": "Beto"
     }
   ],
   "cues": [
@@ -37,130 +51,157 @@
       "type": "music",
       "title": "Gates open · holiday music",
       "who": "DJ / sound",
-      "minutes": 15,
+      "minutes": 45,
       "status": "tentative",
       "script": "",
-      "notes": "Food trucks and vendors open. Letters to Santa table is staffed."
+      "notes": "Food, coffee shop, games table, and letters to Santa are open. No performances yet."
     },
     {
       "id": "c2",
       "type": "host",
-      "title": "Welcome & opening",
+      "title": "Opening",
       "who": "Hosts",
       "minutes": 5,
       "status": "tentative",
-      "script": "¡Buenas noches, Little Rock! Welcome to Light It Up at Plaza Frida, our 2nd annual tree lighting. Bienvenidos al segundo Encendido del Árbol...",
-      "notes": "Thank sponsors. Point people to the Letters to Santa table."
+      "script": "¡Buenas noches! In a few minutes we're going to light up Plaza Frida together...",
+      "notes": "Keep it short. The full welcome comes after the lights."
     },
     {
       "id": "c3",
-      "type": "performance",
-      "title": "Dance performance",
-      "who": "EstiloE",
+      "type": "moment",
+      "title": "Hand out candles",
+      "who": "Volunteers",
       "minutes": 7,
-      "status": "confirmed",
-      "script": "Please welcome to the stage... EstiloE!",
-      "notes": "7-minute set."
+      "status": "tentative",
+      "script": "Our volunteers are coming around with candles. Grab one for everyone in your family.",
+      "notes": "LED (fake) candles."
     },
     {
       "id": "c4",
-      "type": "host",
-      "title": "Thank-you & intro",
-      "who": "Hosts",
-      "minutes": 2,
+      "type": "performance",
+      "title": "Silent Night · candlelight sing-along",
+      "who": "Sarita",
+      "minutes": 5,
       "status": "tentative",
-      "script": "Give it up for EstiloE! Up next, a voice you're going to love...",
-      "notes": ""
+      "script": "Raise your candles and sing with Sarita...",
+      "notes": "The only performance before the lights."
     },
     {
       "id": "c5",
-      "type": "performance",
-      "title": "Live music · 2 songs",
-      "who": "Sarita",
-      "minutes": 8,
-      "status": "tentative",
-      "script": "Please welcome Sarita!",
-      "notes": "Song titles: TBD. Song 1: ___  Song 2: ___"
-    },
-    {
-      "id": "c6",
-      "type": "music",
-      "title": "Music break",
-      "who": "DJ / sound",
-      "minutes": 8,
-      "status": "tentative",
-      "script": "",
-      "notes": "Clear and set the space for the horse. Hosts remind families about the Letters to Santa table."
-    },
-    {
-      "id": "c7",
-      "type": "performance",
-      "title": "Dancing horse performance",
-      "who": "Performer name TBD",
-      "minutes": 10,
-      "status": "tentative",
-      "script": "Everyone please stay behind the line. Here comes something special...",
-      "notes": "Keep a clear perimeter. Confirm the length and the music cue with the handler."
-    },
-    {
-      "id": "c8",
-      "type": "moment",
-      "title": "Candles handed out",
-      "who": "Volunteers",
-      "minutes": 5,
-      "status": "tentative",
-      "script": "Our volunteers are coming around with candles. Grab one for everyone in your family.",
-      "notes": "Candle type (real or LED): TBD."
-    },
-    {
-      "id": "c9",
-      "type": "moment",
-      "title": "Candlelight sing-along",
-      "who": "Everyone",
-      "minutes": 4,
-      "status": "tentative",
-      "script": "Let's raise our candles and sing together...",
-      "notes": "Song: TBD (e.g. Noche de Paz / Silent Night). Put the lyrics on screen or a printed card."
-    },
-    {
-      "id": "c10",
-      "type": "lighting",
-      "title": "Countdown · LIGHT IT UP!",
+      "type": "host",
+      "title": "Countdown",
       "who": "Hosts + crowd",
       "minutes": 3,
       "status": "tentative",
-      "script": "Count down with me! 10, 9, 8... 3, 2, 1... ¡LIGHT IT UP!",
-      "notes": "The tree AND all the plaza lights come on at \"1\". Confirm who flips the switch."
+      "script": "Count down with me! 10, 9, 8... 3, 2, 1...",
+      "notes": "Beto is standing by at the switch."
+    },
+    {
+      "id": "c6",
+      "type": "lighting",
+      "title": "LIGHT IT UP!",
+      "who": "Beto (lights)",
+      "minutes": 2,
+      "status": "confirmed",
+      "script": "¡LIGHT IT UP!",
+      "notes": "The tree AND all the plaza lights come on at 6:05 PM. Snow machines on."
+    },
+    {
+      "id": "c7",
+      "type": "host",
+      "title": "Welcome",
+      "who": "Hosts",
+      "minutes": 5,
+      "status": "tentative",
+      "script": "Welcome to Light It Up, our 2nd annual tree lighting! Bienvenidos al segundo Encendido del Árbol...",
+      "notes": "Thank sponsors. Point people to the games table, letters to Santa, and the coffee shop."
+    },
+    {
+      "id": "c8",
+      "type": "performance",
+      "title": "Eden performance",
+      "who": "Eden",
+      "minutes": 7,
+      "status": "tentative",
+      "script": "Please welcome to the stage...",
+      "notes": "Length TBD. Is this the EstiloE dance (7 min)?"
+    },
+    {
+      "id": "c9",
+      "type": "host",
+      "title": "Buy time",
+      "who": "Hosts",
+      "minutes": 3,
+      "status": "tentative",
+      "script": "",
+      "notes": "Stretch while the horse gets set. Shout-outs, games, letters to Santa."
+    },
+    {
+      "id": "c10",
+      "type": "performance",
+      "title": "Sara & the dancing horse",
+      "who": "Sara",
+      "minutes": 10,
+      "status": "tentative",
+      "script": "Everyone please stay behind the line...",
+      "notes": "Keep a clear perimeter. The horse waste collector stands by."
     },
     {
       "id": "c11",
-      "type": "santa",
-      "title": "Santa arrives!",
-      "who": "Santa",
-      "minutes": 5,
+      "type": "activity",
+      "title": "Games",
+      "who": "Stephi",
+      "minutes": 15,
       "status": "tentative",
-      "script": "Wait... do you hear that? I think someone special saw our lights...",
-      "notes": "Santa's entrance route: TBD."
+      "script": "",
+      "notes": "Piñata."
     },
     {
       "id": "c12",
-      "type": "activity",
-      "title": "Photos with Santa & letter drop-off",
-      "who": "Santa + volunteers",
-      "minutes": 30,
+      "type": "santa",
+      "title": "Lobo's back · pictures",
+      "who": "Lobo + Santa",
+      "minutes": 20,
       "status": "tentative",
       "script": "",
-      "notes": "Kids hand Santa their letters. Background music continues."
+      "notes": "15–20 min. Santa's seat is next to Lobo."
     },
     {
       "id": "c13",
+      "type": "performance",
+      "title": "Feliz Navidad",
+      "who": "Sarita",
+      "minutes": 4,
+      "status": "tentative",
+      "script": "Let's close the night with Sarita!",
+      "notes": ""
+    },
+    {
+      "id": "c14",
       "type": "host",
       "title": "Thank you & goodnight",
       "who": "Hosts",
       "minutes": 3,
       "status": "tentative",
       "script": "Thank you for lighting up Plaza Frida with us! ¡Feliz Navidad!",
-      "notes": "Thank sponsors, vendors, and performers again."
+      "notes": "Thank sponsors, vendors, and performers."
     }
+  ],
+  "prep": [
+    { "id": "p1", "task": "Games and clothes", "owner": "Stephi", "done": false },
+    { "id": "p2", "task": "Seat for Santa next to Lobo", "owner": "", "done": false },
+    { "id": "p3", "task": "Snow machines: decide placement", "owner": "", "done": false },
+    { "id": "p4", "task": "Map out where everything goes", "owner": "", "done": false },
+    { "id": "p5", "task": "Table for games + table for letters to Santa; place the mailbox", "owner": "", "done": false },
+    { "id": "p6", "task": "Blanca tree toward the back of the kiosk", "owner": "", "done": false },
+    { "id": "p7", "task": "Coffee shop service", "owner": "", "done": false },
+    { "id": "p8", "task": "Make sure the barista is ready for Saturday", "owner": "", "done": false },
+    { "id": "p9", "task": "Give Randy instructions (push off Grinch)", "owner": "", "done": false },
+    { "id": "p10", "task": "Cuadra Sebastian sign", "owner": "", "done": false },
+    { "id": "p11", "task": "Charge information", "owner": "Ky", "done": false },
+    { "id": "p12", "task": "Red & white ribbon for the parking stanchions", "owner": "", "done": false },
+    { "id": "p13", "task": "Piñata", "owner": "", "done": false },
+    { "id": "p14", "task": "Horse waste collector", "owner": "", "done": false },
+    { "id": "p15", "task": "Lights rehearsal with Beto + crew for the night", "owner": "Beto", "done": false }
   ]
 }
