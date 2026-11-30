@@ -268,7 +268,7 @@ function render(){
     </div>
     <div class="spacer"></div>
     ${view==="program" ? `
-      <button class="btn" data-act="print">Print</button>
+      <button class="btn" data-act="print">Print / PDF</button>
       <button class="btn ${editing?"primary":""}" data-act="toggleEdit">${editing?"✓ Done editing":"✏️ Edit"}</button>` : ""}
   </div>
 
@@ -451,7 +451,7 @@ document.addEventListener("click", e=>{
   const ogEl = b.closest("[data-oid]");
   switch(act){
     case "toggleEdit": editing=!editing; render(); break;
-    case "print": editing=false; render(); setTimeout(()=>window.print(),50); break;
+    case "print": window.open("print.html?print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
     case "up": if(ci>0){ [data.cues[ci-1],data.cues[ci]]=[data.cues[ci],data.cues[ci-1]]; commit(); } break;
     case "down": if(ci<data.cues.length-1){ [data.cues[ci+1],data.cues[ci]]=[data.cues[ci],data.cues[ci+1]]; commit(); } break;
     case "dup": data.cues.splice(ci+1,0,{...structuredClone(data.cues[ci]), id:uid("c")}); commit(); break;

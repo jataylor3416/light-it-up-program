@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light It Up Program PDF</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+<style>
+@page{size:letter;margin:0.5in}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1a1a1a;font:9.6pt/1.38 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{max-width:7.5in;margin:0 auto}
+@media screen{body{background:#e9e6df}.page{background:#fff;padding:.5in;margin:20px auto;box-shadow:0 4px 20px rgba(0,0,0,.15)}}
+header{display:flex;gap:16px;align-items:center;border-bottom:3px solid #1f7a32;padding-bottom:10px}
+header img{width:78px;height:78px}
+h1{font:800 24pt/1 "Playfair Display",serif;margin:0}
+h1 .g{color:#1f7a32}h1 .r{color:#c8231b}
+.tag{color:#9a6b12;font-weight:600;margin:3px 0 4px}
+.meta{font-size:9pt;color:#444}
+.meta b{color:#111}
+.note{margin:8px 0 0;font-size:8.8pt;color:#555}
+h2{font:700 8.5pt/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:#1f7a32;margin:14px 0 6px}
+table{width:100%;border-collapse:collapse}
+th{font-size:7.5pt;text-transform:uppercase;letter-spacing:.06em;color:#777;text-align:left;padding:4px 6px;border-bottom:1.5px solid #222}
+td{padding:5px 6px;border-bottom:1px solid #ddd;vertical-align:top}
+tr{break-inside:avoid}
+td.t{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;width:64px;border-left:4px solid var(--c)}
+td.m{white-space:nowrap;text-align:right;width:40px;font-variant-numeric:tabular-nums}
+.seg{font-weight:700}
+.who{color:#9a6b12;font-weight:600}
+.sc{font-style:italic;color:#333}
+.nt{color:#555}
+.ok{font-size:7pt;font-weight:700;color:#1f7a32;text-transform:uppercase;letter-spacing:.05em;margin-left:4px}
+tr.lights td{background:#fff6dc}
+tr.lights .seg{color:#c8231b}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;break-inside:avoid}
+.st{padding:5px 0;border-bottom:1px solid #ddd;break-inside:avoid}
+.st b{display:block}.st span{color:#555;font-size:8.8pt}.st i{color:#9a6b12;font-style:normal;font-weight:600;font-size:8.5pt}
+.ck{display:flex;gap:8px;padding:4px 0;border-bottom:1px solid #ddd;break-inside:avoid}
+.box{width:11px;height:11px;border:1.5px solid #333;border-radius:2px;flex:none;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700}
+.ck .o{margin-left:auto;color:#9a6b12;font-weight:600;white-space:nowrap;padding-left:8px}
+.ck.done .x{text-decoration:line-through;color:#888}
+footer{margin-top:14px;font-size:8pt;color:#888;text-align:center}
+</style>
+</head>
+<body>
+<div class="page" id="p">Loading…</div>
+<script>
+const TYPES={performance:"#c8231b",music:"#3d6fd6",host:"#999",moment:"#d4a017",lighting:"#f2b400",santa:"#e05050",activity:"#1f7a32",other:"#999"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function fmt(min){min=((Math.round(min)%1440)+1440)%1440;let h=Math.floor(min/60),m=min%60;const ap=h>=12?"PM":"AM";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
+fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  // ?draft=1 uses edits saved in this browser (from the Edit screen) instead of the published file
+  try{ if(new URLSearchParams(location.search).has("draft")){ const x=localStorage.getItem("liu-program-draft-v1"); if(x) d=JSON.parse(x); } }catch(e){}
+  const ev=d.event; const [h,m]=(ev.start||"17:00").split(":").map(Number); let t=h*60+(m||0); const st=t;
+  const rows=d.cues.map(c=>{const s=t;t+=Number(c.minutes)||0;return{c,s}});
+  const date=ev.date?new Date(ev.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"Date TBD";
+  const name=esc(ev.name).replace(/^(Light)/i,'<span class="g">$1</span>').replace(/(Up!?)/,'<span class="r">$1</span>');
+  document.title="Light It Up Program "+(ev.date||"");
+  document.getElementById("p").innerHTML=`
+  <header><img src="assets/light-it-up-logo.png" alt="">
+    <div><h1>${name}</h1><div class="tag">${esc(ev.tagline)}</div>
+    <div class="meta"><b>${date}</b> · <b>${fmt(st)} – ${fmt(t)}</b> · ${esc(ev.venue)} · Hosts: ${esc(ev.hosts)}</div></div></header>
+  ${ev.notes?`<p class="note">${esc(ev.notes)}</p>`:""}
+  <h2>Run of show</h2>
+  <table><thead><tr><th>Time</th><th>Segment</th><th>Host script · notes</th><th style="text-align:right">Min</th></tr></thead><tbody>
+  ${rows.map(({c,s})=>`<tr class="${c.type==="lighting"?"lights":""}">
+    <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}</td>
+    <td style="width:34%"><div class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}${c.status==="confirmed"?'<span class="ok">✓ confirmed</span>':""}</div>${c.who?`<div class="who">${esc(c.who)}</div>`:""}</td>
+    <td>${c.script?`<div class="sc">“${esc(c.script)}”</div>`:""}${c.notes?`<div class="nt">${esc(c.notes)}</div>`:""}</td>
+    <td class="m">${c.minutes}</td></tr>`).join("")}
+  </tbody></table>
+  <div class="cols">
+    <div><h2>Running all night</h2>${(d.ongoing||[]).map(o=>`<div class="st"><b>${esc(o.title)}</b><i>${esc(o.when)}${o.owner?" · "+esc(o.owner):""}</i><br><span>${esc(o.detail)}</span></div>`).join("")}</div>
+    <div><h2>Prep checklist</h2>${(d.prep||[]).map(p=>`<div class="ck ${p.done?"done":""}"><span class="box">${p.done?"✓":""}</span><span class="x">${esc(p.task)}</span>${p.owner?`<span class="o">${esc(p.owner)}</span>`:""}</div>`).join("")}</div>
+  </div>
+  <footer>Plaza Frida · Light It Up! · Live version: jataylor3416.github.io/light-it-up-program</footer>`;
+  document.body.dataset.ready="1";
+  if(new URLSearchParams(location.search).has("print")) document.fonts.ready.then(()=>setTimeout(()=>window.print(),300));
+});
+</script>
+</body>
+</html>
