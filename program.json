@@ -3,198 +3,165 @@
     "name": "Light It Up! 2026",
     "tagline": "2nd Annual Tree Lighting · 2° Encendido del Árbol",
     "date": "2026-12-05",
-    "start": "17:00",
+    "start": "17:30",
     "venue": "Plaza Frida · Little Rock, AR",
     "hosts": "Jamie Taylor · Co-host TBD",
-    "notes": "Lights go on at 6:05 PM. The only performance before the lighting is Silent Night. Times are estimates except where marked Confirmed."
+    "notes": "Lights go up at 5:45 PM. Music between segments = Jamie's Light It Up playlist. Only two songs are set: the opening song ([OPENING SONG]) and the light-it-up song ([LIGHT IT UP SONG]). Emcee lines are a guide, so say them your own way. EN / ES."
   },
   "ongoing": [
     {
       "id": "o1",
+      "title": "Playlist (between segments)",
+      "detail": "Jamie's Light It Up playlist. Only two songs are set: [OPENING SONG] for the welcome and [LIGHT IT UP SONG] at the lighting. Fade down whenever the emcees talk.",
+      "when": "All night",
+      "owner": "DJ / sound"
+    },
+    {
+      "id": "o2",
       "title": "Letters to Santa table",
       "detail": "Kids write a letter, seal it in an envelope, and drop it in the mailbox.",
       "when": "All night",
       "owner": "TBD"
     },
     {
-      "id": "o2",
+      "id": "o3",
       "title": "Games table",
-      "detail": "Games for kids, plus the piñata.",
-      "when": "All night · games segment after the horse",
+      "detail": "Two games blocks: 6:05 and 6:40. Piñata.",
+      "when": "6:05 & 6:40 PM",
       "owner": "Stephi"
     },
     {
-      "id": "o3",
+      "id": "o4",
       "title": "Coffee shop service",
-      "detail": "Barista confirmed and ready for Saturday.",
+      "detail": "Barista ready for Saturday.",
       "when": "All night",
       "owner": "TBD"
     },
     {
-      "id": "o4",
-      "title": "Background music",
-      "detail": "Holiday playlist between segments. Lower it during host announcements.",
-      "when": "Between segments",
-      "owner": "DJ / sound TBD"
-    },
-    {
       "id": "o5",
       "title": "Christmas tree + plaza lights",
-      "detail": "Stay dark until 6:05 PM. Beto runs the lights.",
-      "when": "On at 6:05 PM",
+      "detail": "Stay dark until 5:45 PM. Beto runs the lights.",
+      "when": "On at 5:45 PM",
       "owner": "Beto"
+    },
+    {
+      "id": "o6",
+      "title": "Horsey & Santa photos",
+      "detail": "Photo spot with the horse and Santa (seat next to Lobo).",
+      "when": "6:55 PM to close",
+      "owner": "Sarah + Santa"
     }
   ],
   "cues": [
     {
       "id": "c1",
-      "type": "music",
-      "title": "Gates open · holiday music",
-      "who": "DJ / sound",
-      "minutes": 45,
-      "status": "tentative",
-      "script": "",
-      "notes": "Food, coffee shop, games table, and letters to Santa are open. No performances yet."
+      "type": "host",
+      "title": "Welcome",
+      "who": "Emcees",
+      "minutes": 10,
+      "status": "confirmed",
+      "script": "¡Buenas noches, Little Rock! Good evening and welcome to Plaza Frida for Light It Up, our 2nd annual tree lighting! ¡Bienvenidos al segundo Encendido del Árbol!\n\nTonight we have music, dancing, games, a very special visitor from the North Pole... and in just a few minutes, we're going to light up this whole plaza together. En unos minutos vamos a encender toda la plaza, ¡juntos!\n\nBefore we start, a big thank-you to our sponsors, our vendors, and everyone who made tonight happen. Kids, the Letters to Santa table is open. Write your letter and drop it in the mailbox. ¡Niños, escriban su carta a Santa y déjenla en el buzón!\n\nGrab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time.",
+      "notes": "DJ: [OPENING SONG] plays as the emcees walk up. Fade it down under the first line."
     },
     {
       "id": "c2",
-      "type": "host",
-      "title": "Opening",
-      "who": "Hosts",
+      "type": "performance",
+      "title": "Silent Night",
+      "who": "Sarita",
       "minutes": 5,
-      "status": "tentative",
-      "script": "¡Buenas noches! In a few minutes we're going to light up Plaza Frida together...",
-      "notes": "Keep it short. The full welcome comes after the lights."
+      "status": "confirmed",
+      "script": "To get us ready for the big moment, we have a beautiful voice for you. Please welcome Sarita, singing Silent Night! Un aplauso para Sarita con Noche de Paz.\n\n[after the song] ¡Gracias, Sarita! Isn't she amazing? Give it up one more time!",
+      "notes": "Contact: Armando (Sarita's dad). Queue her track. Lights stay dark."
     },
     {
       "id": "c3",
-      "type": "moment",
-      "title": "Hand out candles",
-      "who": "Volunteers",
-      "minutes": 7,
-      "status": "tentative",
-      "script": "Our volunteers are coming around with candles. Grab one for everyone in your family.",
-      "notes": "LED (fake) candles."
+      "type": "lighting",
+      "title": "LIGHTS GO UP",
+      "who": "Emcees + Beto (lights)",
+      "minutes": 10,
+      "status": "confirmed",
+      "script": "Okay, Plaza Frida, this is it! ¡Llegó el momento! Everybody look at the tree. Mamás, papás, get your phones ready.\n\nCount down with me, in English y en español! 10... 9... 8... 7... 6... 5... 4... 3... 2... 1... ¡LIGHT IT UP!\n\n[lights on] ¡Feliz Navidad, Little Rock! Look at that! Take your pictures, find your family, and enjoy the lights. ¡Qué bonito!",
+      "notes": "At \"1\": Beto turns on the tree AND all the plaza lights, DJ hits [LIGHT IT UP SONG], snow machines on. Let the song play. The emcees only talk again near the end."
     },
     {
       "id": "c4",
       "type": "performance",
-      "title": "Silent Night · candlelight sing-along",
-      "who": "Sarita",
-      "minutes": 5,
-      "status": "tentative",
-      "script": "Raise your candles and sing with Sarita...",
-      "notes": "The only performance before the lights."
+      "title": "Polar Express",
+      "who": "Estilo E Model Academy",
+      "minutes": 10,
+      "status": "confirmed",
+      "script": "Now that we're all lit up, it's time to dance! All the way from Estilo E Model Academy, they're bringing you a little Polar Express magic. Please welcome... ¡Estilo E!\n\n[after] ¡Bravo, Estilo E! What a performance. Another round of applause for these dancers and their families!",
+      "notes": "Contact: Estilo E Model Academy. Queue the Polar Express track."
     },
     {
       "id": "c5",
-      "type": "host",
-      "title": "Countdown",
-      "who": "Hosts + crowd",
-      "minutes": 3,
-      "status": "tentative",
-      "script": "Count down with me! 10, 9, 8... 3, 2, 1...",
-      "notes": "Beto is standing by at the switch."
+      "type": "activity",
+      "title": "Games",
+      "who": "Stephi + emcees",
+      "minutes": 15,
+      "status": "confirmed",
+      "script": "Who's ready to play? ¿Quién quiere jugar? Kids, head over to the games table with Stephi. We've got games, prizes, and a piñata coming up!\n\nAnd grown-ups, this is a great time to visit our vendors and grab another coffee. Don't forget the Letters to Santa table, because somebody special might be reading them very soon...",
+      "notes": "Playlist under the games. Emcees roam and hype."
     },
     {
       "id": "c6",
-      "type": "lighting",
-      "title": "LIGHT IT UP!",
-      "who": "Beto (lights)",
-      "minutes": 2,
-      "status": "confirmed",
-      "script": "¡LIGHT IT UP!",
-      "notes": "The tree AND all the plaza lights come on at 6:05 PM. Snow machines on."
-    },
-    {
-      "id": "c15",
       "type": "santa",
       "title": "Santa arrives!",
       "who": "Santa",
-      "minutes": 5,
-      "status": "tentative",
-      "script": "Wait... do you hear that? I think someone special saw our lights...",
-      "notes": "Right after the lights come on. Santa walks to his seat next to Lobo. Entrance route: TBD."
+      "minutes": 10,
+      "status": "confirmed",
+      "script": "Wait, wait, wait... everybody quiet for a second. ¡Silencio! Do you hear that? I think I hear... sleigh bells!\n\nKids, help me call him! Ready? SAN-TA! SAN-TA! ¡SAN-TA!\n\n[Santa enters] He's here! ¡Llegó Santa Claus! Welcome to Plaza Frida, Santa! Everybody wave!",
+      "notes": "Santa's entrance route TBD. Santa waves, then heads to his seat next to Lobo."
     },
     {
       "id": "c7",
-      "type": "host",
-      "title": "Welcome",
-      "who": "Hosts",
-      "minutes": 5,
-      "status": "tentative",
-      "script": "Welcome to Light It Up, our 2nd annual tree lighting! Bienvenidos al segundo Encendido del Árbol...",
-      "notes": "Thank sponsors. Point people to the games table, letters to Santa, and the coffee shop."
+      "type": "performance",
+      "title": "Jingle Bells (Santa chases the Grinch off)",
+      "who": "Eric, Lobo & Sarah",
+      "minutes": 10,
+      "status": "confirmed",
+      "script": "Santa, you got here just in time, because we have one more surprise. Please welcome Eric, Lobo, and Sarah with Jingle Bells! Everybody sing along. ¡Todos a cantar!\n\n[Grinch appears] Uh-oh... who invited HIM? Is that... the Grinch?! Santa, help!\n\n[Santa chases the Grinch off] Bye-bye, Grinch! Nobody's stealing Christmas at Plaza Frida tonight! ¡Aquí no se roba la Navidad!",
+      "notes": "At the finish, Santa chases the Grinch (Randy) off. Give Randy instructions beforehand."
     },
     {
       "id": "c8",
-      "type": "performance",
-      "title": "Dance performance",
-      "who": "EstiloE (Eden)",
-      "minutes": 7,
+      "type": "activity",
+      "title": "Games",
+      "who": "Stephi + emcees",
+      "minutes": 15,
       "status": "confirmed",
-      "script": "Please welcome to the stage... EstiloE!",
-      "notes": "7-minute set."
+      "script": "Round two! ¡Segunda ronda de juegos! Kids, back to the games table with Stephi. Who's going to break the piñata?\n\nAnd in just a few minutes, Santa and our dancing horse will be ready for pictures.",
+      "notes": "Playlist under the games. Piñata in this block if not used earlier."
     },
     {
       "id": "c9",
-      "type": "host",
-      "title": "Buy time",
-      "who": "Hosts",
-      "minutes": 3,
-      "status": "tentative",
-      "script": "",
-      "notes": "Stretch while the horse gets set. Shout-outs, games, letters to Santa."
+      "type": "santa",
+      "title": "Horsey & Santa photos open",
+      "who": "Sarah + Santa",
+      "minutes": 5,
+      "status": "confirmed",
+      "script": "Photos are open! Line up for pictures with Santa and our dancing horse, right over by Lobo. ¡Fotos con Santa y el caballo! Bring your letters to Santa, too. He'll be here the rest of the night.",
+      "notes": "Photos run for the rest of the night. Keep a clear line. The horse waste collector stands by."
     },
     {
       "id": "c10",
       "type": "performance",
-      "title": "Sara & the dancing horse",
-      "who": "Sara",
-      "minutes": 10,
-      "status": "tentative",
-      "script": "Everyone please stay behind the line...",
-      "notes": "Keep a clear perimeter. The horse waste collector stands by."
+      "title": "Feliz Navidad",
+      "who": "Sarita",
+      "minutes": 5,
+      "status": "confirmed",
+      "script": "Before we open the dance floor, Sarita is back to bring it home. Everybody sing with her. You know the words! Please welcome back Sarita with Feliz Navidad!\n\n[after] ¡Gracias, Sarita! Thank you, Plaza Frida! ¡Feliz Navidad y próspero Año Nuevo!",
+      "notes": "Contact: Armando (Sarita's dad)."
     },
     {
       "id": "c11",
-      "type": "activity",
-      "title": "Games",
-      "who": "Stephi",
-      "minutes": 15,
-      "status": "tentative",
-      "script": "",
-      "notes": "Piñata."
-    },
-    {
-      "id": "c12",
-      "type": "santa",
-      "title": "Lobo's back · pictures",
-      "who": "Lobo + Santa",
-      "minutes": 20,
-      "status": "tentative",
-      "script": "",
-      "notes": "15–20 min. Santa's seat is next to Lobo."
-    },
-    {
-      "id": "c13",
-      "type": "performance",
-      "title": "Feliz Navidad",
-      "who": "Sarita",
-      "minutes": 4,
-      "status": "tentative",
-      "script": "Let's close the night with Sarita!",
-      "notes": ""
-    },
-    {
-      "id": "c14",
-      "type": "host",
-      "title": "Thank you & goodnight",
-      "who": "Hosts",
-      "minutes": 3,
-      "status": "tentative",
-      "script": "Thank you for lighting up Plaza Frida with us! ¡Feliz Navidad!",
-      "notes": "Thank sponsors, vendors, and performers."
+      "type": "music",
+      "title": "Open dance floor",
+      "who": "DJ / sound",
+      "minutes": 0,
+      "status": "confirmed",
+      "script": "We're taking down the barriers, so the floor is YOURS! ¡A bailar! Stay, dance, take pictures with Santa, and enjoy the lights. Thank you for lighting up Plaza Frida with us. ¡Buenas noches y Feliz Navidad!",
+      "notes": "Crew removes the barriers. Playlist on for dancing until close."
     }
   ],
   "prep": [

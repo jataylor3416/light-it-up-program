@@ -310,7 +310,7 @@ function ongoingHTML(o){
 function cueHTML({c,s,e}){
   const T = TYPES[c.type]||TYPES.other;
   return `<div class="cue ${c.type==="lighting"?"lighting":""}" style="--c:${T.color}">
-    <div class="time">${fmt(s)}<small>to ${fmt(e)}</small></div>
+    <div class="time">${fmt(s)}<small>${c.minutes?"to "+fmt(e):"rest of night"}</small></div>
     <div>
       <span class="type">${c.type==="lighting"?"✨ ":""}${T.label}</span>
       <div class="ctitle">${esc(c.title)}</div>
@@ -318,7 +318,7 @@ function cueHTML({c,s,e}){
       ${c.script?`<div class="script">🎤 ${esc(c.script)}</div>`:""}
       ${c.notes?`<div class="notes">${esc(c.notes)}</div>`:""}
     </div>
-    <div class="right"><span class="mins">${c.minutes} min</span><span class="pill ${c.status}">${c.status==="confirmed"?"Confirmed":"Tentative"}</span></div>
+    <div class="right"><span class="mins">${c.minutes?c.minutes+" min":"Open-ended"}</span><span class="pill ${c.status}">${c.status==="confirmed"?"Confirmed":"Tentative"}</span></div>
   </div>`;
 }
 
@@ -433,7 +433,7 @@ function tickLive(){
       ${cur.c.script?`<div class="script" style="text-align:left">🎤 ${esc(cur.c.script)}</div>`:""}
       ${cur.c.notes?`<div class="notes">${esc(cur.c.notes)}</div>`:""}
     </div>
-    ${nxt?`<div class="next"><div><div class="type" style="--c:${(TYPES[nxt.c.type]||TYPES.other).color}">Up next</div><b>${esc(nxt.c.title)}</b>${nxt.c.who?` · <span class="who">${esc(nxt.c.who)}</span>`:""}</div><div class="mins">${nxt.c.minutes} min</div></div>`:""}
+    ${nxt?`<div class="next"><div><div class="type" style="--c:${(TYPES[nxt.c.type]||TYPES.other).color}">Up next</div><b>${esc(nxt.c.title)}</b>${nxt.c.who?` · <span class="who">${esc(nxt.c.who)}</span>`:""}</div><div class="mins">${nxt.c.minutes?nxt.c.minutes+" min":"open"}</div></div>`:""}
     ${ctl}`;
 }
 function jumpTo(i){

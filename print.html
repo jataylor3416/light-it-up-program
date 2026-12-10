@@ -28,7 +28,7 @@ td.t{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;width:
 td.m{white-space:nowrap;text-align:right;width:40px;font-variant-numeric:tabular-nums}
 .seg{font-weight:700}
 .who{color:#9a6b12;font-weight:600}
-.sc{font-style:italic;color:#333}
+.sc{font-style:italic;color:#333;white-space:pre-line;margin-bottom:3px}
 .nt{color:#555}
 .ok{font-size:7pt;font-weight:700;color:#1f7a32;text-transform:uppercase;letter-spacing:.05em;margin-left:4px}
 tr.lights td{background:#fff6dc}
@@ -66,9 +66,9 @@ fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=
   <table><thead><tr><th>Time</th><th>Segment</th><th>Host script · notes</th><th style="text-align:right">Min</th></tr></thead><tbody>
   ${rows.map(({c,s})=>`<tr class="${c.type==="lighting"?"lights":""}">
     <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}</td>
-    <td style="width:34%"><div class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}${c.status==="confirmed"?'<span class="ok">✓ confirmed</span>':""}</div>${c.who?`<div class="who">${esc(c.who)}</div>`:""}</td>
+    <td style="width:25%"><div class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}</div>${c.who?`<div class="who">${esc(c.who)}</div>`:""}</td>
     <td>${c.script?`<div class="sc">“${esc(c.script)}”</div>`:""}${c.notes?`<div class="nt">${esc(c.notes)}</div>`:""}</td>
-    <td class="m">${c.minutes}</td></tr>`).join("")}
+    <td class="m">${c.minutes||"open"}</td></tr>`).join("")}
   </tbody></table>
   <div class="cols">
     <div><h2>Running all night</h2>${(d.ongoing||[]).map(o=>`<div class="st"><b>${esc(o.title)}</b><i>${esc(o.when)}${o.owner?" · "+esc(o.owner):""}</i><br><span>${esc(o.detail)}</span></div>`).join("")}</div>
