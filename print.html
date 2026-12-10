@@ -72,7 +72,7 @@ function scriptHTML(s){
 function fmt(min){min=((Math.round(min)%1440)+1440)%1440;let h=Math.floor(min/60),m=min%60;const ap=h>=12?"PM":"AM";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
 fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
   // ?draft=1 uses edits saved in this browser (from the Edit screen) instead of the published file
-  try{ if(new URLSearchParams(location.search).has("draft")){ const x=localStorage.getItem("liu-program-draft-v1"); if(x) d=JSON.parse(x); } }catch(e){}
+  try{ if(new URLSearchParams(location.search).has("draft")){ const x=JSON.parse(localStorage.getItem("liu-program-draft-v2")||"null"); if(x&&x.data) d=x.data; } }catch(e){}
   const ev=d.event; const [h,m]=(ev.start||"17:00").split(":").map(Number); let t=h*60+(m||0); const st=t;
   const rows=d.cues.map(c=>{const s=t;t+=Number(c.minutes)||0;return{c,s}});
   const date=ev.date?new Date(ev.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"Date TBD";

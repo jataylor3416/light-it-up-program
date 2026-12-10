@@ -173,7 +173,9 @@ footer a{color:var(--gold)}
 
 <script>
 const REPO = "jataylor3416/light-it-up-program";
-const DRAFT_KEY = "liu-program-draft-v1";
+const DRAFT_KEY = "liu-program-draft-v2";
+// a draft remembers which published version it was made from; if the published program changes, the old draft is dropped
+const sig = o => { const t=JSON.stringify(o); let h=0; for(let i=0;i<t.length;i++){ h=(h*31+t.charCodeAt(i))|0; } return String(h); };
 const VIEW_KEY = "liu-view";
 const LIVE_KEY = "liu-live-start";
 
@@ -207,8 +209,10 @@ async function load(){
     document.getElementById("app").innerHTML = '<p style="padding:40px">Could not load program.json. If you opened this file directly, run it from a web server or GitHub Pages.</p>';
     return;
   }
-  const d = safeGet(DRAFT_KEY);
-  data = d ? JSON.parse(d) : structuredClone(published);
+  safeSet("liu-program-draft-v1", null); // old-format drafts hid updates; clear them
+  let draft = null; try{ draft = JSON.parse(safeGet(DRAFT_KEY)||"null"); }catch(e){}
+  if(draft && draft.base === sig(published) && draft.data){ data = draft.data; }
+  else { if(draft) { safeSet(DRAFT_KEY, null); setTimeout(()=>toast("The program was updated, so old edits on this device were cleared"),300); } data = structuredClone(published); }
   render();
 }
 
@@ -229,7 +233,7 @@ function durText(m){ const h=Math.floor(m/60), mm=m%60; return (h? h+" hr ":"")+
 /* ---------- draft state ---------- */
 function isDirty(){ return JSON.stringify(data) !== JSON.stringify(published); }
 function commit(rerender=true){
-  if(isDirty()) safeSet(DRAFT_KEY, JSON.stringify(data)); else safeSet(DRAFT_KEY, null);
+  if(isDirty()) safeSet(DRAFT_KEY, JSON.stringify({base:sig(published), data})); else safeSet(DRAFT_KEY, null);
   updateDraftBar();
   if(rerender) render();
 }
