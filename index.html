@@ -278,6 +278,7 @@ function render(){
     <div class="spacer"></div>
     ${view==="program" ? `
       <button class="btn" data-act="print">Print / PDF</button>
+      <button class="btn" data-act="printTalent" title="Times only, for performers">Talent PDF</button>
       <button class="btn ${editing?"primary":""}" data-act="toggleEdit">${editing?"✓ Done editing":"✏️ Edit"}</button>` : ""}
   </div>
 
@@ -470,6 +471,7 @@ document.addEventListener("click", e=>{
   const ogEl = b.closest("[data-oid]");
   switch(act){
     case "toggleEdit": editing=!editing; render(); break;
+    case "printTalent": window.open("print.html?talent=1&print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
     case "print": window.open("print.html?print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
     case "up": if(ci>0){ [data.cues[ci-1],data.cues[ci]]=[data.cues[ci],data.cues[ci-1]]; commit(); } break;
     case "down": if(ci<data.cues.length-1){ [data.cues[ci+1],data.cues[ci]]=[data.cues[ci],data.cues[ci+1]]; commit(); } break;

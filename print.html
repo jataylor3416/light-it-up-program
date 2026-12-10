@@ -51,6 +51,13 @@ tr.lights .seg{color:#c8231b}
 .box{width:11px;height:11px;border:1.5px solid #333;border-radius:2px;flex:none;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700}
 .ck .o{margin-left:auto;color:#9a6b12;font-weight:600;white-space:nowrap;padding-left:8px}
 .ck.done .x{text-decoration:line-through;color:#888}
+body.talent{font-size:11pt}
+body.talent td{padding:9px 8px}
+body.talent td.t{width:96px}
+body.talent .seg{font-size:12pt}
+body.talent header img{width:96px;height:96px}
+body.talent h1{font-size:30pt}
+.end{display:block;font-weight:500;color:#777;font-size:8.5pt}
 footer{margin-top:14px;font-size:8pt;color:#888;text-align:center}
 </style>
 </head>
@@ -73,24 +80,26 @@ function fmt(min){min=((Math.round(min)%1440)+1440)%1440;let h=Math.floor(min/60
 fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
   // ?draft=1 uses edits saved in this browser (from the Edit screen) instead of the published file
   try{ if(new URLSearchParams(location.search).has("draft")){ const x=JSON.parse(localStorage.getItem("liu-program-draft-v2")||"null"); if(x&&x.data) d=x.data; } }catch(e){}
+  const TALENT=new URLSearchParams(location.search).has("talent"); if(TALENT) document.body.classList.add("talent");
   const ev=d.event; const [h,m]=(ev.start||"17:00").split(":").map(Number); let t=h*60+(m||0); const st=t;
   const rows=d.cues.map(c=>{const s=t;t+=Number(c.minutes)||0;return{c,s}});
   const date=ev.date?new Date(ev.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"Date TBD";
   const name=esc(ev.name).replace(/^(Light)/i,'<span class="g">$1</span>').replace(/(Up!?)/,'<span class="r">$1</span>');
-  document.title="Light It Up Program "+(ev.date||"");
+  document.title=(TALENT?"Light It Up Talent Schedule ":"Light It Up Program ")+(ev.date||"");
   document.getElementById("p").innerHTML=`
   <header><img src="assets/light-it-up-logo.png" alt="">
     <div><h1>${name}</h1><div class="tag">${esc(ev.tagline)}</div>
     <div class="meta"><b>${date}</b> · <b>${fmt(st)} – ${fmt(t)}</b> · ${esc(ev.venue)} · Hosts: ${esc(ev.hosts)}</div></div></header>
-  ${ev.notes?`<p class="note">${esc(ev.notes)}</p>`:""}
-  <h2>Schedule at a glance</h2>
+  ${TALENT?`<p class="note">Schedule for performers &amp; talent · Programa para artistas. Times are approximate · Los horarios son aproximados.</p>`:(ev.notes?`<p class="note">${esc(ev.notes)}</p>`:"")}
+  <h2>${TALENT?"Run of show":"Schedule at a glance"}</h2>
   <table><thead><tr><th>Time</th><th>Segment</th><th>Who</th><th style="text-align:right">Min</th></tr></thead><tbody>
   ${rows.map(({c,s})=>`<tr class="${c.type==="lighting"?"lights":""}">
-    <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}</td>
+    <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}${TALENT?`<small class="end">${c.minutes?"to "+fmt(s+Number(c.minutes)):"rest of night"}</small>`:""}</td>
     <td><span class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}</span></td>
     <td class="who">${esc(c.who)}</td>
     <td class="m">${c.minutes||"open"}</td></tr>`).join("")}
   </tbody></table>
+  ${TALENT?"":`
   <div class="cols">
     <div><h2>Running all night</h2>${(d.ongoing||[]).map(o=>`<div class="st"><b>${esc(o.title)}</b><i>${esc(o.when)}${o.owner?" · "+esc(o.owner):""}</i><br><span>${esc(o.detail)}</span></div>`).join("")}</div>
     <div><h2>Prep checklist</h2>${(d.prep||[]).map(p=>`<div class="ck ${p.done?"done":""}"><span class="box">${p.done?"✓":""}</span><span class="x">${esc(p.task)}</span>${p.owner?`<span class="o">${esc(p.owner)}</span>`:""}</div>`).join("")}</div>
@@ -100,7 +109,8 @@ fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=
     <div class="bh"><b class="bt">${fmt(s)}</b><span class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}</span><span class="who">${esc(c.who)}</span><span class="bm">${c.minutes?c.minutes+" min":"open"}</span></div>
     ${c.script?`<div class="sc">${scriptHTML(c.script)}</div>`:""}${c.notes?`<div class="nt">Crew: ${esc(c.notes)}</div>`:""}
   </section>`).join("")}
-  <footer>Plaza Frida · Light It Up! · Live version: jataylor3416.github.io/light-it-up-program</footer>`;
+`}
+  <footer>Plaza Frida · Light It Up!${TALENT?" · Little Rock, AR":" · Live version: jataylor3416.github.io/light-it-up-program"}</footer>`;
   document.body.dataset.ready="1";
   if(new URLSearchParams(location.search).has("print")) document.fonts.ready.then(()=>setTimeout(()=>window.print(),300));
 });

@@ -36,4 +36,4 @@ Open `program.json` on GitHub, click the pencil, and change the text between the
 | `ongoing[]` | stations that run all night (letters to Santa, music, tree) |
 
 ## PDF
-Click **Print / PDF** on the page and choose "Save as PDF". It uses `print.html`, a compact 2-page layout that always matches `program.json`. A copy is saved as `Light-It-Up-2026-Program.pdf`, but it won't update on its own after edits.
+Click **Talent PDF** for a one-page times-only schedule for performers. Click **Print / PDF** on the page and choose "Save as PDF". It uses `print.html`, a compact 2-page layout that always matches `program.json`. A copy is saved as `Light-It-Up-2026-Program.pdf`, but it won't update on its own after edits.
