@@ -5,14 +5,14 @@
     "date": "2026-12-05",
     "start": "17:30",
     "venue": "Plaza Frida · Little Rock, AR",
-    "hosts": "Jamie Taylor · Co-host TBD",
-    "notes": "Lights go up at 5:45 PM. Music between segments = Jamie's Light It Up playlist. Only two songs are set: the opening song ([OPENING SONG]) and the light-it-up song ([LIGHT IT UP SONG]). Emcee lines are a guide, so say them your own way. EN / ES."
+    "hosts": "Jamie (English) · Steph (Español)",
+    "notes": "Lights go up at 5:45 PM. Emcees: Jamie speaks English, Steph speaks Spanish. Lines are a guide, so say them your own way. Music between segments is Jamie's Light It Up playlist. Only two songs are set: \"A Plaza Frida Christmas\" (opening) and \"Light It Up\" (the lighting). Game names are pending."
   },
   "ongoing": [
     {
       "id": "o1",
       "title": "Playlist (between segments)",
-      "detail": "Jamie's Light It Up playlist. Only two songs are set: [OPENING SONG] for the welcome and [LIGHT IT UP SONG] at the lighting. Fade down whenever the emcees talk.",
+      "detail": "Jamie's Light It Up playlist. Only two songs are set: \"A Plaza Frida Christmas\" for the welcome and \"Light It Up\" at the lighting. Fade down whenever the emcees talk.",
       "when": "All night",
       "owner": "DJ / sound"
     },
@@ -26,9 +26,9 @@
     {
       "id": "o3",
       "title": "Games table",
-      "detail": "Two games blocks: 6:05 and 6:40. Piñata.",
+      "detail": "Two games blocks: 6:05 and 6:40. Game names pending. Piñata.",
       "when": "6:05 & 6:40 PM",
-      "owner": "Stephi"
+      "owner": "TBD"
     },
     {
       "id": "o4",
@@ -57,11 +57,11 @@
       "id": "c1",
       "type": "host",
       "title": "Welcome",
-      "who": "Emcees",
+      "who": "Jamie & Steph",
       "minutes": 10,
       "status": "confirmed",
-      "script": "¡Buenas noches, Little Rock! Good evening and welcome to Plaza Frida for Light It Up, our 2nd annual tree lighting! ¡Bienvenidos al segundo Encendido del Árbol!\n\nTonight we have music, dancing, games, a very special visitor from the North Pole... and in just a few minutes, we're going to light up this whole plaza together. En unos minutos vamos a encender toda la plaza, ¡juntos!\n\nBefore we start, a big thank-you to our sponsors, our vendors, and everyone who made tonight happen. Kids, the Letters to Santa table is open. Write your letter and drop it in the mailbox. ¡Niños, escriban su carta a Santa y déjenla en el buzón!\n\nGrab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time.",
-      "notes": "DJ: [OPENING SONG] plays as the emcees walk up. Fade it down under the first line."
+      "script": "[DJ: \"A Plaza Frida Christmas\" plays as Jamie & Steph walk up. Fade it down under the first line.]\nJAMIE: Good evening, Little Rock! Welcome to Plaza Frida for our 2nd annual Light It Up celebration!\nSTEPH: ¡Buenas noches, Little Rock! ¡Bienvenidos a Plaza Frida a nuestra segunda celebración anual de Light It Up, el Encendido del Árbol!\nJAMIE: I'm Jamie...\nSTEPH: ...¡y yo soy Steph! Esta noche la vamos a pasar increíble.\nJAMIE: Tonight we've got music, dancing, games, and a very special visitor from the North Pole. And in just a few minutes, we're going to light up this entire plaza together.\nSTEPH: Esta noche tenemos música, baile, juegos y una visita muy especial desde el Polo Norte. Y en unos minutos vamos a encender toda la plaza, ¡todos juntos!\nJAMIE: Before we get started, a huge thank-you to our sponsors, our vendors, and every volunteer who made tonight happen.\nSTEPH: Muchísimas gracias a nuestros patrocinadores, a los vendedores y a todos los voluntarios que hicieron posible esta noche.\nJAMIE: Kids, the Letters to Santa table is open. Write your letter, put it in an envelope, and drop it in the mailbox.\nSTEPH: Niños, ya está abierta la mesa de Cartas a Santa. Escriban su carta, pónganla en un sobre y déjenla en el buzón.\nJAMIE: Grab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time!\nSTEPH: Pasen por algo de comer, un cafecito calientito, y busquen un lugar cerca del árbol, ¡porque ya casi es hora!",
+      "notes": "DJ: \"A Plaza Frida Christmas\" as the emcees walk up."
     },
     {
       "id": "c2",
@@ -70,18 +70,18 @@
       "who": "Sarita",
       "minutes": 5,
       "status": "confirmed",
-      "script": "To get us ready for the big moment, we have a beautiful voice for you. Please welcome Sarita, singing Silent Night! Un aplauso para Sarita con Noche de Paz.\n\n[after the song] ¡Gracias, Sarita! Isn't she amazing? Give it up one more time!",
+      "script": "JAMIE: To get us ready for the big moment, we have a beautiful voice for you tonight.\nSTEPH: Para prepararnos para el gran momento, tenemos una voz preciosa.\nJAMIE: Please welcome Sarita, singing Silent Night!\nSTEPH: Con ustedes... ¡Sarita, con Noche de Paz!\n[Sarita sings Silent Night]\nJAMIE: Wasn't that beautiful? One more time for Sarita!\nSTEPH: ¡Qué bonito! ¡Otro aplauso para Sarita!",
       "notes": "Contact: Armando (Sarita's dad). Queue her track. Lights stay dark."
     },
     {
       "id": "c3",
       "type": "lighting",
       "title": "LIGHTS GO UP",
-      "who": "Emcees + Beto (lights)",
+      "who": "Jamie & Steph + Beto (lights)",
       "minutes": 10,
       "status": "confirmed",
-      "script": "Okay, Plaza Frida, this is it! ¡Llegó el momento! Everybody look at the tree. Mamás, papás, get your phones ready.\n\nCount down with me, in English y en español! 10... 9... 8... 7... 6... 5... 4... 3... 2... 1... ¡LIGHT IT UP!\n\n[lights on] ¡Feliz Navidad, Little Rock! Look at that! Take your pictures, find your family, and enjoy the lights. ¡Qué bonito!",
-      "notes": "At \"1\": Beto turns on the tree AND all the plaza lights, DJ hits [LIGHT IT UP SONG], snow machines on. Let the song play. The emcees only talk again near the end."
+      "script": "JAMIE: Okay, Plaza Frida... this is it!\nSTEPH: ¡Llegó el momento!\nJAMIE: Everybody turn and look at the tree. Moms and dads, get those phones ready!\nSTEPH: Todos volteen a ver el árbol. Mamás y papás, ¡saquen sus celulares!\nJAMIE: We're counting down from ten. I'll start in English...\nSTEPH: ...¡y yo termino en español! ¿Listos?\nJAMIE: 10... 9... 8... 7... 6...\nSTEPH: ¡Cinco... cuatro... tres... dos... uno!\nJAMIE & STEPH: LIGHT IT UP!\n[Beto: tree + all plaza lights ON · DJ: \"Light It Up\" · snow machines ON]\nJAMIE: Merry Christmas, Little Rock! Look at that!\nSTEPH: ¡Feliz Navidad! ¡Miren nada más qué bonito!\nJAMIE: Take your pictures, hug your family, and enjoy the lights.\nSTEPH: Tómense sus fotos, abracen a su familia y disfruten las luces.\n[Let \"Light It Up\" play out. Emcees stay off mic until the song ends.]",
+      "notes": "At \"uno\": Beto turns on the tree AND all the plaza lights, DJ hits \"Light It Up\", snow machines on."
     },
     {
       "id": "c4",
@@ -90,18 +90,18 @@
       "who": "Estilo E Model Academy",
       "minutes": 10,
       "status": "confirmed",
-      "script": "Now that we're all lit up, it's time to dance! All the way from Estilo E Model Academy, they're bringing you a little Polar Express magic. Please welcome... ¡Estilo E!\n\n[after] ¡Bravo, Estilo E! What a performance. Another round of applause for these dancers and their families!",
+      "script": "JAMIE: Now that we're all lit up... it's time to dance!\nSTEPH: Ahora que ya estamos iluminados, ¡es hora de bailar!\nJAMIE: From Estilo E Model Academy, they're bringing a little Polar Express magic to Plaza Frida. Please welcome Estilo E!\nSTEPH: Desde Estilo E Model Academy, nos traen la magia del Expreso Polar. ¡Un fuerte aplauso para Estilo E!\n[Estilo E performs Polar Express]\nJAMIE: Amazing! Give it up for Estilo E and all their families!\nSTEPH: ¡Bravo! ¡Un aplauso para Estilo E y sus familias!",
       "notes": "Contact: Estilo E Model Academy. Queue the Polar Express track."
     },
     {
       "id": "c5",
       "type": "activity",
       "title": "Games",
-      "who": "Stephi + emcees",
+      "who": "Jamie & Steph",
       "minutes": 15,
       "status": "confirmed",
-      "script": "Who's ready to play? ¿Quién quiere jugar? Kids, head over to the games table with Stephi. We've got games, prizes, and a piñata coming up!\n\nAnd grown-ups, this is a great time to visit our vendors and grab another coffee. Don't forget the Letters to Santa table, because somebody special might be reading them very soon...",
-      "notes": "Playlist under the games. Emcees roam and hype."
+      "script": "JAMIE: Who's ready to play some games?\nSTEPH: ¿Quién está listo para jugar?\nJAMIE: Kids, come on over to the games area! Our first game is [GAME 1, name pending].\nSTEPH: ¡Niños, vengan al área de juegos! El primer juego es [JUEGO 1, nombre pendiente].\n[Explain the rules, pick players, announce winners]\nJAMIE: Grown-ups, this is a great time to visit our vendors and grab another coffee.\nSTEPH: Y los adultos, aprovechen para visitar a nuestros vendedores y tomarse otro cafecito.\nJAMIE: And don't forget your letters to Santa... somebody special might be reading them very soon!\nSTEPH: Y no se olviden de la mesa de Cartas a Santa... ¡porque alguien muy especial las va a leer muy pronto!\n[Next game: GAME 2, name pending]",
+      "notes": "Game names pending. Playlist under the games."
     },
     {
       "id": "c6",
@@ -110,7 +110,7 @@
       "who": "Santa",
       "minutes": 10,
       "status": "confirmed",
-      "script": "Wait, wait, wait... everybody quiet for a second. ¡Silencio! Do you hear that? I think I hear... sleigh bells!\n\nKids, help me call him! Ready? SAN-TA! SAN-TA! ¡SAN-TA!\n\n[Santa enters] He's here! ¡Llegó Santa Claus! Welcome to Plaza Frida, Santa! Everybody wave!",
+      "script": "JAMIE: Wait, wait, wait... everybody quiet for a second.\nSTEPH: ¡Shhh! Silencio todos...\nJAMIE: Do you hear that? I think I hear... sleigh bells!\nSTEPH: ¿Escuchan eso? ¡Creo que son los cascabeles del trineo!\nJAMIE: Kids, help us call him! Ready? SAN-TA! SAN-TA!\nSTEPH: ¡Todos juntos! ¡SAN-TA! ¡SAN-TA!\n[Santa enters]\nJAMIE: He's here! Welcome to Plaza Frida, Santa!\nSTEPH: ¡Llegó Santa Claus! ¡Bienvenido a Plaza Frida, Santa! ¡Todos salúdenlo!",
       "notes": "Santa's entrance route TBD. Santa waves, then heads to his seat next to Lobo."
     },
     {
@@ -120,18 +120,18 @@
       "who": "Eric, Lobo & Sarah",
       "minutes": 10,
       "status": "confirmed",
-      "script": "Santa, you got here just in time, because we have one more surprise. Please welcome Eric, Lobo, and Sarah with Jingle Bells! Everybody sing along. ¡Todos a cantar!\n\n[Grinch appears] Uh-oh... who invited HIM? Is that... the Grinch?! Santa, help!\n\n[Santa chases the Grinch off] Bye-bye, Grinch! Nobody's stealing Christmas at Plaza Frida tonight! ¡Aquí no se roba la Navidad!",
+      "script": "JAMIE: Santa, you made it just in time, because we've got one more surprise for you.\nSTEPH: Santa, llegaste justo a tiempo, porque tenemos una sorpresa más.\nJAMIE: Please welcome Eric, Lobo, and Sarah with Jingle Bells! Everybody sing along!\nSTEPH: ¡Con ustedes, Eric, Lobo y Sarah con Jingle Bells! ¡Todos a cantar!\n[Performance. The Grinch (Randy) sneaks in near the end.]\nJAMIE: Uh-oh... who invited HIM? Is that... the Grinch?!\nSTEPH: ¡Ay no! ¿Quién invitó al Grinch?\nJAMIE: Santa, help!\n[Santa chases the Grinch off]\nSTEPH: ¡Adiós, Grinch! ¡En Plaza Frida nadie se roba la Navidad!\nJAMIE: Bye-bye, Grinch! Nobody steals Christmas at Plaza Frida!",
       "notes": "At the finish, Santa chases the Grinch (Randy) off. Give Randy instructions beforehand."
     },
     {
       "id": "c8",
       "type": "activity",
       "title": "Games",
-      "who": "Stephi + emcees",
+      "who": "Jamie & Steph",
       "minutes": 15,
       "status": "confirmed",
-      "script": "Round two! ¡Segunda ronda de juegos! Kids, back to the games table with Stephi. Who's going to break the piñata?\n\nAnd in just a few minutes, Santa and our dancing horse will be ready for pictures.",
-      "notes": "Playlist under the games. Piñata in this block if not used earlier."
+      "script": "JAMIE: Round two! Kids, back to the games area. This one is [GAME 3, name pending].\nSTEPH: ¡Segunda ronda! Niños, regresen al área de juegos. Este juego es [JUEGO 3, nombre pendiente].\n[Explain the rules, pick players, announce winners]\nJAMIE: And in just a few minutes, Santa and our dancing horse will be ready for pictures!\nSTEPH: ¡Y en unos minutos, Santa y nuestro caballo bailarín van a estar listos para las fotos!",
+      "notes": "Game names pending. Playlist under the games."
     },
     {
       "id": "c9",
@@ -140,7 +140,7 @@
       "who": "Sarah + Santa",
       "minutes": 5,
       "status": "confirmed",
-      "script": "Photos are open! Line up for pictures with Santa and our dancing horse, right over by Lobo. ¡Fotos con Santa y el caballo! Bring your letters to Santa, too. He'll be here the rest of the night.",
+      "script": "JAMIE: Photos are open! Line up for pictures with Santa and our dancing horse, right over by Lobo.\nSTEPH: ¡Ya pueden tomarse fotos con Santa y el caballo bailarín! Hagan su fila junto a Lobo.\nJAMIE: Bring your letter, too. Santa's here the rest of the night.\nSTEPH: Traigan su carta. Santa va a estar aquí toda la noche.",
       "notes": "Photos run for the rest of the night. Keep a clear line. The horse waste collector stands by."
     },
     {
@@ -150,7 +150,7 @@
       "who": "Sarita",
       "minutes": 5,
       "status": "confirmed",
-      "script": "Before we open the dance floor, Sarita is back to bring it home. Everybody sing with her. You know the words! Please welcome back Sarita with Feliz Navidad!\n\n[after] ¡Gracias, Sarita! Thank you, Plaza Frida! ¡Feliz Navidad y próspero Año Nuevo!",
+      "script": "JAMIE: Before we open up the dance floor, Sarita is back to bring it home!\nSTEPH: Antes de abrir la pista de baile, ¡Sarita regresa para cerrar con broche de oro!\nJAMIE: You all know this one, so sing it loud. Please welcome back Sarita with Feliz Navidad!\nSTEPH: Todos se la saben, ¡así que a cantar fuerte! ¡Sarita, con Feliz Navidad!\n[Sarita sings Feliz Navidad]\nJAMIE: Thank you, Sarita!\nSTEPH: ¡Gracias, Sarita!",
       "notes": "Contact: Armando (Sarita's dad)."
     },
     {
@@ -160,15 +160,15 @@
       "who": "DJ / sound",
       "minutes": 0,
       "status": "confirmed",
-      "script": "We're taking down the barriers, so the floor is YOURS! ¡A bailar! Stay, dance, take pictures with Santa, and enjoy the lights. Thank you for lighting up Plaza Frida with us. ¡Buenas noches y Feliz Navidad!",
+      "script": "JAMIE: We're taking down the barriers, so the floor is all yours!\nSTEPH: Estamos quitando las barreras. ¡La pista es toda suya! ¡A bailar!\nJAMIE: Stay, dance, take pictures with Santa, and enjoy the lights. Thank you for lighting up Plaza Frida with us!\nSTEPH: Quédense, bailen, tómense fotos con Santa y disfruten las luces. ¡Gracias por iluminar Plaza Frida con nosotros!\nJAMIE & STEPH: Merry Christmas! ¡Feliz Navidad!",
       "notes": "Crew removes the barriers. Playlist on for dancing until close."
     }
   ],
   "prep": [
     {
       "id": "p1",
-      "task": "Games and clothes",
-      "owner": "Stephi",
+      "task": "Games (names pending) and clothes",
+      "owner": "",
       "done": false
     },
     {

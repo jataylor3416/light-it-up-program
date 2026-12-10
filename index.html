@@ -75,7 +75,11 @@ h2{font:700 13px/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:var
 .ctitle{font-weight:700;font-size:16px}
 .who{color:var(--gold);font-weight:600;font-size:14px}
 .type{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c);margin-bottom:2px}
-.script{margin-top:8px;padding:8px 12px;border-left:2px solid var(--gold);background:rgba(242,198,109,.06);border-radius:0 8px 8px 0;font-style:italic;white-space:pre-wrap}
+.script{margin-top:8px;padding:8px 12px;border-left:2px solid var(--gold);background:rgba(242,198,109,.06);border-radius:0 8px 8px 0}
+.ln{display:flex;gap:10px;padding:3px 0}
+.spk{flex:none;min-width:58px;font-size:11.5px;letter-spacing:.06em;padding-top:2px}
+.spk-jamie{color:#7fdc8b}.spk-steph{color:#ff8a80}.spk-both{color:var(--gold)}
+.dir{color:var(--muted);font-size:13px;font-style:italic;padding:3px 0}
 .notes{color:var(--muted);font-size:13.5px;margin-top:6px;white-space:pre-wrap}
 .right{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
 .mins{font-weight:700;font-variant-numeric:tabular-nums}
@@ -150,6 +154,7 @@ footer a{color:var(--gold)}
   .cue,.og{background:#fff!important;border-color:#bbb;break-inside:avoid;padding:8px 12px}
   .cue{border-left-color:var(--c)}
   .script{background:#f6f2e8;color:#000}
+  .spk-jamie{color:#1f7a32}.spk-steph{color:#c8231b}.spk-both{color:#9a6b12}
   .pill.tentative{color:#555;background:#eee}
   .pill.confirmed{color:#16651f;background:#e3f3e5}
 }
@@ -298,6 +303,16 @@ function render(){
   if(view==="live") startLive(); else stopLive();
 }
 
+function scriptHTML(s){
+  // lines like "JAMIE: ..." / "STEPH: ..." get a speaker label; [brackets] are stage directions
+  return String(s||"").split("\n").filter(l=>l.trim()).map(l=>{
+    const m = l.match(/^([A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ &]*):\s*(.*)$/);
+    if(m){ const who=m[1].trim(), k=who.includes("&")?"both":who.toLowerCase().replace(/[^a-z]/g,"");
+      return `<div class="ln"><b class="spk spk-${k}">${esc(who)}</b><span>${esc(m[2])}</span></div>`; }
+    if(/^\[.*\]$/.test(l.trim())) return `<div class="dir">${esc(l.trim())}</div>`;
+    return `<div class="ln"><span>${esc(l)}</span></div>`;
+  }).join("");
+}
 function titleHTML(name){
   // color "Light" green, "Up" red like the logo; falls back to plain text
   const n = esc(name);
@@ -315,7 +330,7 @@ function cueHTML({c,s,e}){
       <span class="type">${c.type==="lighting"?"✨ ":""}${T.label}</span>
       <div class="ctitle">${esc(c.title)}</div>
       ${c.who?`<div class="who">${esc(c.who)}</div>`:""}
-      ${c.script?`<div class="script">🎤 ${esc(c.script)}</div>`:""}
+      ${c.script?`<div class="script">${scriptHTML(c.script)}</div>`:""}
       ${c.notes?`<div class="notes">${esc(c.notes)}</div>`:""}
     </div>
     <div class="right"><span class="mins">${c.minutes?c.minutes+" min":"Open-ended"}</span><span class="pill ${c.status}">${c.status==="confirmed"?"Confirmed":"Tentative"}</span></div>
@@ -365,7 +380,7 @@ function cueFormHTML({c,s,e},i){
         <option value="confirmed" ${c.status==="confirmed"?"selected":""}>Confirmed</option></select></label>
       <label class="l">Minutes<div class="stepper"><button data-act="minus">−</button><input type="number" min="0" step="1" data-cf="minutes" value="${c.minutes}"><button data-act="plus">+</button></div></label>
     </div>
-    <label class="l">Host script (what the MC says)<textarea data-cf="script" rows="2">${esc(c.script)}</textarea></label>
+    <label class="l">Emcee script (start lines with JAMIE: or STEPH:, [brackets] = stage direction)<textarea data-cf="script" rows="6">${esc(c.script)}</textarea></label>
     <label class="l">Notes / cues for crew<textarea data-cf="notes" rows="2">${esc(c.notes)}</textarea></label>
   </div>`;
 }
@@ -430,7 +445,7 @@ function tickLive(){
       <div class="big">${esc(cur.c.title)}</div>
       ${cur.c.who?`<div class="who">${esc(cur.c.who)}</div>`:""}
       <div class="count ${left<60000?"over":""}">${mm}:${String(ss).padStart(2,"0")}</div>
-      ${cur.c.script?`<div class="script" style="text-align:left">🎤 ${esc(cur.c.script)}</div>`:""}
+      ${cur.c.script?`<div class="script" style="text-align:left">${scriptHTML(cur.c.script)}</div>`:""}
       ${cur.c.notes?`<div class="notes">${esc(cur.c.notes)}</div>`:""}
     </div>
     ${nxt?`<div class="next"><div><div class="type" style="--c:${(TYPES[nxt.c.type]||TYPES.other).color}">Up next</div><b>${esc(nxt.c.title)}</b>${nxt.c.who?` · <span class="who">${esc(nxt.c.who)}</span>`:""}</div><div class="mins">${nxt.c.minutes?nxt.c.minutes+" min":"open"}</div></div>`:""}
