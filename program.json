@@ -2,7 +2,7 @@
   "event": {
     "name": "Light It Up! 2026",
     "tagline": "2nd Annual Tree Lighting · 2° Encendido del Árbol",
-    "date": "2026-12-05",
+    "date": "2026-12-11",
     "start": "17:30",
     "venue": "Plaza Frida · Little Rock, AR",
     "hosts": "Jamie (English) · Steph (Español)",
@@ -14,7 +14,7 @@
       "title": "Playlist (between segments)",
       "detail": "Jamie's Light It Up playlist. Only two songs are set: \"A Plaza Frida Christmas\" for the welcome and \"Light It Up\" at the lighting. Fade down whenever the emcees talk.",
       "when": "All night",
-      "owner": "DJ / sound"
+      "owner": "Playlist"
     },
     {
       "id": "o2",
@@ -33,7 +33,7 @@
     {
       "id": "o4",
       "title": "Coffee shop service",
-      "detail": "Barista ready for Saturday.",
+      "detail": "Barista ready for Friday.",
       "when": "All night",
       "owner": "TBD"
     },
@@ -47,9 +47,9 @@
     {
       "id": "o6",
       "title": "Horsey & Santa photos",
-      "detail": "Photo spot with the horse and Santa (seat next to Lobo).",
+      "detail": "Photo spot with the horse and Santa, run by Erik & Nikki (seat next to Lobo).",
       "when": "6:55 PM to close",
-      "owner": "Sarah + Santa"
+      "owner": "Erik & Nikki"
     }
   ],
   "cues": [
@@ -60,8 +60,8 @@
       "who": "Jamie & Steph",
       "minutes": 10,
       "status": "confirmed",
-      "script": "[DJ: \"A Plaza Frida Christmas\" plays as Jamie & Steph walk up. Fade it down under the first line.]\nJAMIE: Good evening, Little Rock! Welcome to Plaza Frida for our 2nd annual Light It Up celebration!\nSTEPH: ¡Buenas noches, Little Rock! ¡Bienvenidos a Plaza Frida a nuestra segunda celebración anual de Light It Up, el Encendido del Árbol!\nJAMIE: I'm Jamie...\nSTEPH: ...¡y yo soy Steph! Esta noche la vamos a pasar increíble.\nJAMIE: Tonight we've got music, dancing, games, and a very special visitor from the North Pole. And in just a few minutes, we're going to light up this entire plaza together.\nSTEPH: Esta noche tenemos música, baile, juegos y una visita muy especial desde el Polo Norte. Y en unos minutos vamos a encender toda la plaza, ¡todos juntos!\nJAMIE: Before we get started, a huge thank-you to our sponsors, our vendors, and every volunteer who made tonight happen.\nSTEPH: Muchísimas gracias a nuestros patrocinadores, a los vendedores y a todos los voluntarios que hicieron posible esta noche.\nJAMIE: Kids, the Letters to Santa table is open. Write your letter, put it in an envelope, and drop it in the mailbox.\nSTEPH: Niños, ya está abierta la mesa de Cartas a Santa. Escriban su carta, pónganla en un sobre y déjenla en el buzón.\nJAMIE: Grab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time!\nSTEPH: Pasen por algo de comer, un cafecito calientito, y busquen un lugar cerca del árbol, ¡porque ya casi es hora!",
-      "notes": "DJ: \"A Plaza Frida Christmas\" as the emcees walk up."
+      "script": "[Music: \"A Plaza Frida Christmas\" plays as Jamie & Steph walk up. Fade it down under the first line.]\nJAMIE: Good evening, Little Rock! Welcome to Plaza Frida for our 2nd annual Light It Up celebration!\nSTEPH: ¡Buenas noches, Little Rock! ¡Bienvenidos a Plaza Frida a nuestra segunda celebración anual de Light It Up, el Encendido del Árbol!\nJAMIE: I'm Jamie...\nSTEPH: ...¡y yo soy Steph! Esta noche la vamos a pasar increíble.\nJAMIE: Tonight we've got music, dancing, games, and a very special visitor from the North Pole. And in just a few minutes, we're going to light up this entire plaza together.\nSTEPH: Esta noche tenemos música, baile, juegos y una visita muy especial desde el Polo Norte. Y en unos minutos vamos a encender toda la plaza, ¡todos juntos!\nJAMIE: Before we get started, a huge thank-you to our sponsors, our vendors, and every volunteer who made tonight happen.\nSTEPH: Muchísimas gracias a nuestros patrocinadores, a los vendedores y a todos los voluntarios que hicieron posible esta noche.\nJAMIE: Kids, the Letters to Santa table is open. Write your letter, put it in an envelope, and drop it in the mailbox.\nSTEPH: Niños, ya está abierta la mesa de Cartas a Santa. Escriban su carta, pónganla en un sobre y déjenla en el buzón.\nJAMIE: Grab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time!\nSTEPH: Pasen por algo de comer, un cafecito calientito, y busquen un lugar cerca del árbol, ¡porque ya casi es hora!",
+      "notes": "Music: \"A Plaza Frida Christmas\" as the emcees walk up."
     },
     {
       "id": "c2",
@@ -80,8 +80,8 @@
       "who": "Jamie & Steph + Beto (lights)",
       "minutes": 10,
       "status": "confirmed",
-      "script": "JAMIE: Okay, Plaza Frida... this is it!\nSTEPH: ¡Llegó el momento!\nJAMIE: Everybody turn and look at the tree. Moms and dads, get those phones ready!\nSTEPH: Todos volteen a ver el árbol. Mamás y papás, ¡saquen sus celulares!\nJAMIE: We're counting down from ten. I'll start in English...\nSTEPH: ...¡y yo termino en español! ¿Listos?\nJAMIE: 10... 9... 8... 7... 6...\nSTEPH: ¡Cinco... cuatro... tres... dos... uno!\nJAMIE & STEPH: LIGHT IT UP!\n[Beto: tree + all plaza lights ON · DJ: \"Light It Up\" · snow machines ON]\nJAMIE: Merry Christmas, Little Rock! Look at that!\nSTEPH: ¡Feliz Navidad! ¡Miren nada más qué bonito!\nJAMIE: Take your pictures, hug your family, and enjoy the lights.\nSTEPH: Tómense sus fotos, abracen a su familia y disfruten las luces.\n[Let \"Light It Up\" play out. Emcees stay off mic until the song ends.]",
-      "notes": "At \"uno\": Beto turns on the tree AND all the plaza lights, DJ hits \"Light It Up\", snow machines on."
+      "script": "JAMIE: Okay, Plaza Frida... this is it!\nSTEPH: ¡Llegó el momento!\nJAMIE: Everybody turn and look at the tree. Moms and dads, get those phones ready!\nSTEPH: Todos volteen a ver el árbol. Mamás y papás, ¡saquen sus celulares!\nJAMIE: We're counting down from ten. I'll start in English...\nSTEPH: ...¡y yo termino en español! ¿Listos?\nJAMIE: 10... 9... 8... 7... 6...\nSTEPH: ¡Cinco... cuatro... tres... dos... uno!\nJAMIE & STEPH: LIGHT IT UP!\n[Beto: tree + all plaza lights ON · Music: \"Light It Up\" · snow machines ON]\nJAMIE: Merry Christmas, Little Rock! Look at that!\nSTEPH: ¡Feliz Navidad! ¡Miren nada más qué bonito!\nJAMIE: Take your pictures, hug your family, and enjoy the lights.\nSTEPH: Tómense sus fotos, abracen a su familia y disfruten las luces.\n[Let \"Light It Up\" play out. Emcees stay off mic until the song ends.]",
+      "notes": "At \"uno\": Beto turns on the tree AND all the plaza lights, music cue: \"Light It Up\", snow machines on."
     },
     {
       "id": "c4",
@@ -137,11 +137,11 @@
       "id": "c9",
       "type": "santa",
       "title": "Horsey & Santa photos open",
-      "who": "Sarah + Santa",
+      "who": "Erik & Nikki",
       "minutes": 5,
       "status": "confirmed",
       "script": "JAMIE: Photos are open! Line up for pictures with Santa and our dancing horse, right over by Lobo.\nSTEPH: ¡Ya pueden tomarse fotos con Santa y el caballo bailarín! Hagan su fila junto a Lobo.\nJAMIE: Bring your letter, too. Santa's here the rest of the night.\nSTEPH: Traigan su carta. Santa va a estar aquí toda la noche.",
-      "notes": "Photos run for the rest of the night. Keep a clear line. The horse waste collector stands by."
+      "notes": "Erik & Nikki run photos for the rest of the night. Keep a clear line. The horse waste collector stands by."
     },
     {
       "id": "c10",
@@ -156,12 +156,12 @@
     {
       "id": "c11",
       "type": "music",
-      "title": "Open dance floor",
-      "who": "DJ / sound",
+      "title": "Music",
+      "who": "Playlist",
       "minutes": 0,
       "status": "confirmed",
       "script": "JAMIE: We're taking down the barriers, so the floor is all yours!\nSTEPH: Estamos quitando las barreras. ¡La pista es toda suya! ¡A bailar!\nJAMIE: Stay, dance, take pictures with Santa, and enjoy the lights. Thank you for lighting up Plaza Frida with us!\nSTEPH: Quédense, bailen, tómense fotos con Santa y disfruten las luces. ¡Gracias por iluminar Plaza Frida con nosotros!\nJAMIE & STEPH: Merry Christmas! ¡Feliz Navidad!",
-      "notes": "Crew removes the barriers. Playlist on for dancing until close."
+      "notes": "Crew removes the barriers. Playlist on for dancing until close. No DJ."
     }
   ],
   "prep": [
@@ -209,7 +209,7 @@
     },
     {
       "id": "p8",
-      "task": "Make sure the barista is ready for Saturday",
+      "task": "Make sure the barista is ready for Friday",
       "owner": "",
       "done": false
     },
