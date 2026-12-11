@@ -83,9 +83,9 @@ fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=
   try{ if(new URLSearchParams(location.search).has("draft")){ const x=JSON.parse(localStorage.getItem("liu-program-draft-v2")||"null"); if(x&&x.data) d=x.data; } }catch(e){}
   const Q=new URLSearchParams(location.search), TALENT=Q.has("talent"), ES=Q.get("lang")==="es"; if(TALENT) document.body.classList.add("talent");
   const L=ES?{to:"hasta",rest:"resto de la noche",hosts:"Presentadores",time:"Hora",seg:"Segmento",who:"Quién",call:"Llegada",min:"Min",open:"libre",run:"Programa para artistas",
-      note:"Los horarios son aproximados. Por favor lleguen a su hora de llegada. Prueba de sonido a las 5:00 PM. Todos en el radio, canal 1.",title:"Light It Up Programa para artistas "}
+      note:"Los horarios son aproximados. Prueba de sonido a las 5:00 PM. Todos en el radio, canal 1.",title:"Light It Up Programa para artistas "}
     :{to:"to",rest:"rest of night",hosts:"Hosts",time:"Time",seg:"Segment",who:"Who",call:"Call time",min:"Min",open:"open",run:"Talent schedule",
-      note:"Times are approximate. Please arrive by your call time. Sound check at 5:00 PM. Everyone on radio channel 1.",title:"Light It Up Talent Schedule "};
+      note:"Times are approximate. Sound check at 5:00 PM. Everyone on radio channel 1.",title:"Light It Up Talent Schedule "};
   const tr=s=>ES?String(s||"").replace("On site","Ya en sitio").replace("Sound check","Prueba de sonido"):String(s||"");
   const ev=d.event; const [h,m]=(ev.start||"17:00").split(":").map(Number); let t=h*60+(m||0); const st=t;
   const rows=d.cues.map(c=>{const s=t;t+=Number(c.minutes)||0;return{c,s}});
@@ -99,12 +99,11 @@ fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=
     <div class="meta"><b>${date}</b> · <b>${fmt(st)} – ${fmt(t)}</b> · ${esc(ev.venue)} · ${L.hosts}: ${esc(ES&&ev.hosts_es?ev.hosts_es:ev.hosts)}</div></div></header>
   ${TALENT?`<p class="note"><b>${L.run}.</b> ${L.note}</p>`:(ev.notes?`<p class="note">${esc(ev.notes)}</p>`:"")}
   <h2>${TALENT?L.run:"Schedule at a glance"}</h2>
-  <table><thead><tr><th>${L.time}</th><th>${L.seg}</th><th>${L.who}</th>${TALENT?`<th>${L.call}</th>`:""}<th style="text-align:right">${L.min}</th></tr></thead><tbody>
+  <table><thead><tr><th>${L.time}</th><th>${L.seg}</th><th>${L.who}</th><th style="text-align:right">${L.min}</th></tr></thead><tbody>
   ${rows.map(({c,s})=>`<tr class="${c.type==="lighting"?"lights":""}">
     <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}${TALENT?`<small class="end">${c.minutes?L.to+" "+fmt(s+Number(c.minutes)):L.rest}</small>`:""}</td>
     <td><span class="seg">${c.type==="lighting"?"✨ ":""}${esc(TALENT?T(c):c.title)}</span></td>
     <td class="who">${esc(TALENT?W(c):c.who)}</td>
-    ${TALENT?`<td class="call">${esc(tr(c.call))||"—"}</td>`:""}
     <td class="m">${c.minutes||L.open}</td></tr>`).join("")}
   </tbody></table>
   ${TALENT?"":`
