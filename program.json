@@ -6,7 +6,7 @@
     "start": "17:30",
     "venue": "Plaza Frida · Little Rock, AR",
     "hosts": "Jamie (English) · Steph (Español)",
-    "notes": "Lights go up at 5:45 PM. Sound check at 5:00 PM.\n• Everyone on radio channel 1.\n• Emcees: Jamie speaks English, Steph speaks Spanish. Lines are a guide, so say them your own way.\n• No games table. Toys (prizes) are under the table behind the kiosko, and game materials are on top. Jamie & Steph grab them there.\n• Games: 1) Remove the Bows · 2) Musical Wrapping Paper · 3) Ornament Cup Balance.\n• Countdown is all in Spanish, 10 to 1. At \"¡Uno!\" the plaza team turns on the lights and Jamie hits the snow machine.\n• Music: \"A Plaza Frida Christmas\" opens and \"Light It Up\" plays at the lighting. Otherwise the DJ plays the plaza playlist, then Christmas music once it ends.\n• Lobo holds the barrier (red circle on the map) between the crowd and the kiosko.",
+    "notes": "Lights go up at 5:45 PM. Sound check at 5:00 PM.\n• 5:35: Jamie, Yishaq & Steph hand out candles before Silent Night.\n• Everyone on radio channel 1.\n• Emcees: Jamie speaks English, Steph speaks Spanish. Lines are a guide, so say them your own way.\n• No games table. Toys (prizes) are under the table behind the kiosko, and game materials are on top. Jamie & Steph grab them there.\n• Games: 1) Remove the Bows · 2) Musical Wrapping Paper · 3) Ornament Cup Balance.\n• Countdown is all in Spanish, 10 to 1. At \"¡Uno!\" the plaza team turns on the lights and Jamie hits the snow machine.\n• Music: \"A Plaza Frida Christmas\" opens and \"Light It Up\" plays at the lighting. Otherwise the DJ plays the plaza playlist, then Christmas music once it ends.\n• Lobo holds the barrier (red circle on the map) between the crowd and the kiosko.",
     "hosts_es": "Jamie (inglés) · Steph (español)"
   },
   "ongoing": [
@@ -75,11 +75,24 @@
       "title_es": "Bienvenida",
       "who": "Jamie & Steph",
       "who_es": "Jamie y Steph",
-      "minutes": 10,
+      "minutes": 5,
       "status": "confirmed",
       "call": "5:00 PM",
-      "script": "[DJ: \"A Plaza Frida Christmas\" plays as Jamie & Steph walk up. Fade it down under the first line.]\nJAMIE: Good evening, Little Rock! Welcome to Plaza Frida for our 2nd annual Light It Up celebration!\nSTEPH: ¡Buenas noches, Little Rock! ¡Bienvenidos a Plaza Frida a nuestra segunda celebración anual de Light It Up, el Encendido del Árbol!\nJAMIE: I'm Jamie...\nSTEPH: ...¡y yo soy Steph! Esta noche la vamos a pasar increíble.\nJAMIE: Tonight we've got music, dancing, games, and a very special visitor from the North Pole. And in just a few minutes, we're going to light up this entire plaza together.\nSTEPH: Esta noche tenemos música, baile, juegos y una visita muy especial desde el Polo Norte. Y en unos minutos vamos a encender toda la plaza, ¡todos juntos!\nJAMIE: Before we get started, a huge thank-you to our sponsors, our vendors, and every volunteer who made tonight happen.\nSTEPH: Muchísimas gracias a nuestros patrocinadores, a los vendedores y a todos los voluntarios que hicieron posible esta noche.\nJAMIE: Kids, the Christmas letters table is open. Write your letter, put it in an envelope, and drop it in the mailbox.\nSTEPH: Niños, ya está abierta la mesa de cartas para Santa. Escriban su carta, pónganla en un sobre y déjenla en el buzón.\nJAMIE: Grab some food, grab a hot coffee from the café, and find a spot near the tree, because it's almost time!\nSTEPH: Pasen por algo de comer, un cafecito calientito, y busquen un lugar cerca del árbol, ¡porque ya casi es hora!",
+      "script": "[DJ: \"A Plaza Frida Christmas\" plays as Jamie & Steph walk up. Fade it down under the first line.]\nJAMIE: Good evening, Little Rock! Welcome to Plaza Frida for our 2nd annual Light It Up celebration!\nSTEPH: ¡Buenas noches, Little Rock! ¡Bienvenidos a Plaza Frida a nuestra segunda celebración anual de Light It Up, el Encendido del Árbol!\nJAMIE: I'm Jamie...\nSTEPH: ...¡y yo soy Steph! Esta noche la vamos a pasar increíble.\nJAMIE: Tonight we've got music, dancing, games, and a very special visitor from the North Pole. And in just a few minutes, we're going to light up this entire plaza together.\nSTEPH: Esta noche tenemos música, baile, juegos y una visita muy especial desde el Polo Norte. Y en unos minutos vamos a encender toda la plaza, ¡todos juntos!\nJAMIE: Before we get started, a huge thank-you to our sponsors, our vendors, and every volunteer who made tonight happen.\nSTEPH: Muchísimas gracias a nuestros patrocinadores, a los vendedores y a todos los voluntarios que hicieron posible esta noche.\nJAMIE: Kids, the Christmas letters table is open. Write your letter, put it in an envelope, and drop it in the mailbox.\nSTEPH: Niños, ya está abierta la mesa de cartas para Santa. Escriban su carta, pónganla en un sobre y déjenla en el buzón.",
       "notes": "DJ: \"A Plaza Frida Christmas\" as the emcees walk up. Sound check at 5:00 PM."
+    },
+    {
+      "id": "c13",
+      "type": "moment",
+      "title": "Hand out candles",
+      "title_es": "Repartir velas",
+      "who": "Jamie, Yishaq & Steph",
+      "who_es": "Jamie, Yishaq y Steph",
+      "minutes": 5,
+      "status": "confirmed",
+      "call": "5:00 PM",
+      "script": "JAMIE: In just a minute we're going to sing together by candlelight, so we're coming around with candles. Grab one for everyone in your family!\nSTEPH: ¡En un momento vamos a cantar juntos con velitas! Ahorita pasamos a repartirlas. ¡Tomen una para cada quien de su familia!\n[Jamie, Yishaq & Steph hand out the candles. DJ plays the playlist softly.]\nJAMIE: Got your candle? Find a spot near the tree, because it's almost time!\nSTEPH: ¿Ya tienen su velita? ¡Busquen un lugar cerca del árbol, porque ya casi es hora!",
+      "notes": "Jamie, Yishaq & Steph hand out the candles (fake/LED) before Silent Night."
     },
     {
       "id": "c2",
@@ -91,7 +104,7 @@
       "minutes": 5,
       "status": "confirmed",
       "call": "5:00 PM",
-      "script": "JAMIE: To get us ready for the big moment, we have a beautiful voice for you tonight.\nSTEPH: Para prepararnos para el gran momento, tenemos una voz preciosa.\nJAMIE: Please welcome Sarita, singing Silent Night!\nSTEPH: Con ustedes... ¡Sarita, con Noche de Paz!\n[Sarita sings Silent Night]\nJAMIE: Wasn't that beautiful? One more time for Sarita!\nSTEPH: ¡Qué bonito! ¡Otro aplauso para Sarita!",
+      "script": "JAMIE: Everybody raise your candles! To get us ready for the big moment, we have a beautiful voice for you tonight.\nSTEPH: ¡Levanten sus velitas! Para prepararnos para el gran momento, tenemos una voz preciosa.\nJAMIE: Please welcome Sarita, singing Silent Night!\nSTEPH: Con ustedes... ¡Sarita, con Noche de Paz!\n[Sarita sings Silent Night]\nJAMIE: Wasn't that beautiful? One more time for Sarita!\nSTEPH: ¡Qué bonito! ¡Otro aplauso para Sarita!",
       "notes": "Contact: Armando (Sarita's dad). Queue her track. Lights stay dark."
     },
     {
