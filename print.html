@@ -18,7 +18,8 @@ h1 .g{color:#1f7a32}h1 .r{color:#c8231b}
 .tag{color:#9a6b12;font-weight:600;margin:3px 0 4px}
 .meta{font-size:9pt;color:#444}
 .meta b{color:#111}
-.note{margin:8px 0 0;font-size:8.8pt;color:#555}
+.note{margin:8px 0 0;font-size:8.8pt;color:#555;white-space:pre-line}
+td.call{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
 h2{font:700 8.5pt/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:#1f7a32;margin:12px 0 5px}
 table{width:100%;border-collapse:collapse}
 th{font-size:7.5pt;text-transform:uppercase;letter-spacing:.06em;color:#777;text-align:left;padding:4px 6px;border-bottom:1.5px solid #222}
@@ -80,24 +81,31 @@ function fmt(min){min=((Math.round(min)%1440)+1440)%1440;let h=Math.floor(min/60
 fetch("program.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
   // ?draft=1 uses edits saved in this browser (from the Edit screen) instead of the published file
   try{ if(new URLSearchParams(location.search).has("draft")){ const x=JSON.parse(localStorage.getItem("liu-program-draft-v2")||"null"); if(x&&x.data) d=x.data; } }catch(e){}
-  const TALENT=new URLSearchParams(location.search).has("talent"); if(TALENT) document.body.classList.add("talent");
+  const Q=new URLSearchParams(location.search), TALENT=Q.has("talent"), ES=Q.get("lang")==="es"; if(TALENT) document.body.classList.add("talent");
+  const L=ES?{to:"hasta",rest:"resto de la noche",hosts:"Presentadores",time:"Hora",seg:"Segmento",who:"Quién",call:"Llegada",min:"Min",open:"libre",run:"Programa para artistas",
+      note:"Los horarios son aproximados. Por favor lleguen a su hora de llegada. Prueba de sonido a las 5:00 PM. Todos en el radio, canal 1.",title:"Light It Up Programa para artistas "}
+    :{to:"to",rest:"rest of night",hosts:"Hosts",time:"Time",seg:"Segment",who:"Who",call:"Call time",min:"Min",open:"open",run:"Talent schedule",
+      note:"Times are approximate. Please arrive by your call time. Sound check at 5:00 PM. Everyone on radio channel 1.",title:"Light It Up Talent Schedule "};
+  const tr=s=>ES?String(s||"").replace("On site","Ya en sitio").replace("Sound check","Prueba de sonido"):String(s||"");
   const ev=d.event; const [h,m]=(ev.start||"17:00").split(":").map(Number); let t=h*60+(m||0); const st=t;
   const rows=d.cues.map(c=>{const s=t;t+=Number(c.minutes)||0;return{c,s}});
-  const date=ev.date?new Date(ev.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"Date TBD";
+  const date=ev.date?new Date(ev.date+"T12:00:00").toLocaleDateString(ES?"es-MX":"en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"Date TBD";
   const name=esc(ev.name).replace(/^(Light)/i,'<span class="g">$1</span>').replace(/(Up!?)/,'<span class="r">$1</span>');
-  document.title=(TALENT?"Light It Up Talent Schedule ":"Light It Up Program ")+(ev.date||"");
+  const T=c=>ES&&c.title_es?c.title_es:c.title, W=c=>ES&&c.who_es?c.who_es:c.who;
+  document.title=(TALENT?L.title:"Light It Up Program ")+(ev.date||"");
   document.getElementById("p").innerHTML=`
   <header><img src="assets/light-it-up-logo.png" alt="">
     <div><h1>${name}</h1><div class="tag">${esc(ev.tagline)}</div>
-    <div class="meta"><b>${date}</b> · <b>${fmt(st)} – ${fmt(t)}</b> · ${esc(ev.venue)} · Hosts: ${esc(ev.hosts)}</div></div></header>
-  ${TALENT?`<p class="note">Schedule for performers &amp; talent · Programa para artistas. Times are approximate · Los horarios son aproximados.</p>`:(ev.notes?`<p class="note">${esc(ev.notes)}</p>`:"")}
-  <h2>${TALENT?"Run of show":"Schedule at a glance"}</h2>
-  <table><thead><tr><th>Time</th><th>Segment</th><th>Who</th><th style="text-align:right">Min</th></tr></thead><tbody>
+    <div class="meta"><b>${date}</b> · <b>${fmt(st)} – ${fmt(t)}</b> · ${esc(ev.venue)} · ${L.hosts}: ${esc(ES&&ev.hosts_es?ev.hosts_es:ev.hosts)}</div></div></header>
+  ${TALENT?`<p class="note"><b>${L.run}.</b> ${L.note}</p>`:(ev.notes?`<p class="note">${esc(ev.notes)}</p>`:"")}
+  <h2>${TALENT?L.run:"Schedule at a glance"}</h2>
+  <table><thead><tr><th>${L.time}</th><th>${L.seg}</th><th>${L.who}</th>${TALENT?`<th>${L.call}</th>`:""}<th style="text-align:right">${L.min}</th></tr></thead><tbody>
   ${rows.map(({c,s})=>`<tr class="${c.type==="lighting"?"lights":""}">
-    <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}${TALENT?`<small class="end">${c.minutes?"to "+fmt(s+Number(c.minutes)):"rest of night"}</small>`:""}</td>
-    <td><span class="seg">${c.type==="lighting"?"✨ ":""}${esc(c.title)}</span></td>
-    <td class="who">${esc(c.who)}</td>
-    <td class="m">${c.minutes||"open"}</td></tr>`).join("")}
+    <td class="t" style="--c:${TYPES[c.type]||TYPES.other}">${fmt(s)}${TALENT?`<small class="end">${c.minutes?L.to+" "+fmt(s+Number(c.minutes)):L.rest}</small>`:""}</td>
+    <td><span class="seg">${c.type==="lighting"?"✨ ":""}${esc(TALENT?T(c):c.title)}</span></td>
+    <td class="who">${esc(TALENT?W(c):c.who)}</td>
+    ${TALENT?`<td class="call">${esc(tr(c.call))||"—"}</td>`:""}
+    <td class="m">${c.minutes||L.open}</td></tr>`).join("")}
   </tbody></table>
   ${TALENT?"":`
   <div class="cols">

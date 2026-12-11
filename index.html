@@ -31,7 +31,7 @@ header.hero{display:flex;gap:22px;align-items:center;padding:28px 0 18px}
 .hero .tag{color:var(--gold);font-weight:600;margin:6px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:14px}
 .meta b{color:var(--text);font-weight:600}
-.evnotes{color:var(--muted);font-size:13.5px;margin:10px 0 0;max-width:62ch}
+.evnotes{color:var(--muted);font-size:13.5px;margin:10px 0 0;max-width:72ch;white-space:pre-line}
 
 /* toolbar */
 .bar{position:sticky;top:0;z-index:20;display:flex;gap:8px;align-items:center;flex-wrap:wrap;
@@ -278,7 +278,8 @@ function render(){
     <div class="spacer"></div>
     ${view==="program" ? `
       <button class="btn" data-act="print">Print / PDF</button>
-      <button class="btn" data-act="printTalent" title="Times only, for performers">Talent PDF</button>
+      <button class="btn" data-act="printTalent" title="Times + call times, for performers">Talent PDF</button>
+      <button class="btn" data-act="printTalentEs" title="Programa para artistas en español">Talent PDF (ES)</button>
       <button class="btn ${editing?"primary":""}" data-act="toggleEdit">${editing?"✓ Done editing":"✏️ Edit"}</button>` : ""}
   </div>
 
@@ -386,6 +387,11 @@ function cueFormHTML({c,s,e},i){
       <label class="l">Minutes<div class="stepper"><button data-act="minus">−</button><input type="number" min="0" step="1" data-cf="minutes" value="${c.minutes}"><button data-act="plus">+</button></div></label>
     </div>
     <label class="l">Emcee script (start lines with JAMIE: or STEPH:, [brackets] = stage direction)<textarea data-cf="script" rows="6">${esc(c.script)}</textarea></label>
+    <div class="row3">
+      <label class="l">Call time (talent PDF)<input data-cf="call" value="${esc(c.call)}" placeholder="e.g. 5:25 PM"></label>
+      <label class="l">Segment in Spanish<input data-cf="title_es" value="${esc(c.title_es)}"></label>
+      <label class="l">Who in Spanish<input data-cf="who_es" value="${esc(c.who_es)}"></label>
+    </div>
     <label class="l">Notes / cues for crew<textarea data-cf="notes" rows="2">${esc(c.notes)}</textarea></label>
   </div>`;
 }
@@ -472,6 +478,7 @@ document.addEventListener("click", e=>{
   switch(act){
     case "toggleEdit": editing=!editing; render(); break;
     case "printTalent": window.open("print.html?talent=1&print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
+    case "printTalentEs": window.open("print.html?talent=1&lang=es&print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
     case "print": window.open("print.html?print=1"+(isDirty()?"&draft=1":""),"_blank"); break;
     case "up": if(ci>0){ [data.cues[ci-1],data.cues[ci]]=[data.cues[ci],data.cues[ci-1]]; commit(); } break;
     case "down": if(ci<data.cues.length-1){ [data.cues[ci+1],data.cues[ci]]=[data.cues[ci],data.cues[ci+1]]; commit(); } break;
